@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-11-28T16:04:53.172426+00:00
+# Poly underdog paper state — 2026-11-28T19:14:03.763992+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **10** ($153.89)  ·  settled **510** (119W / 391L)
+- open **17** ($282.38)  ·  settled **510** (119W / 391L)
 - realized P&L **$-90.57**  ·  ROI **-1.2%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-11-28T15:30:19.019892+00:00
+- last scan: 2026-11-28T19:01:47.297126+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -47,6 +47,13 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Exact Score: Any Other Score? | Yes | 0.300 | $10.93 | 2026-12-02T19:30:14.167240+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-11-30T20:15:10.275675+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.300 | $10.93 | 2026-11-29T18:30:10.215446+00:00 |
+| Will Bitcoin dip to $58,000 November 23-29? | Yes | 0.310 | $15.89 | 2026-11-30T05:00:09.324276+00:00 |
+| Exact Score: Any Other Score? | Yes | 0.268 | $20.93 | 2026-11-30T19:45:09.203372+00:00 |
+| Exact Score: Any Other Score? | Yes | 0.280 | $19.43 | 2026-11-29T17:30:10.162204+00:00 |
+| Exact Score: Any Other Score? | Yes | 0.286 | $19.93 | 2026-11-30T17:30:10.959667+00:00 |
+| Exact Score: Any Other Score? | Yes | 0.280 | $19.93 | 2026-12-02T20:15:11.782253+00:00 |
+| Exact Score: Any Other Score? | Yes | 0.313 | $20.67 | 2026-12-01T20:00:12.479004+00:00 |
+| Exact Score: Any Other Score? | Yes | 0.300 | $11.71 | 2026-11-29T16:15:09.949264+00:00 |
 
 ## Settled
 | market | result | P&L |
