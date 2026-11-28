@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-11-28T19:14:03.763992+00:00
+# Poly underdog paper state — 2026-11-28T22:22:22.459550+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -32,7 +32,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 ## Book
 - open **17** ($282.38)  ·  settled **510** (119W / 391L)
 - realized P&L **$-90.57**  ·  ROI **-1.2%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-11-28T19:01:47.297126+00:00
+- last scan: 2026-11-28T22:02:57.734230+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
