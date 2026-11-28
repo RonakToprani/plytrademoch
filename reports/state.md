@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-11-28T06:40:18.835704+00:00
+# Poly underdog paper state — 2026-11-28T09:49:31.489426+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,33 +30,32 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **13** ($230.01)  ·  settled **498** (118W / 380L)
-- realized P&L **$51.34**  ·  ROI **+0.7%** (backtest exp ~+20.3%)  ·  win **24%** (exp ~29.6%)
-- last scan: 2026-11-09T02:42:00.579137+00:00
+- open **9** ($142.96)  ·  settled **510** (119W / 391L)
+- realized P&L **$-90.57**  ·  ROI **-1.2%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-11-28T09:27:42.448488+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
 |---|---|---|---|---|
 | Will Elif Eralp be the next Governing Mayor of Berli | No | 0.304 | $16.52 | 2026-09-20T23:59:07.655567+00:00 |
-| Will David Eby be the next Premier of British Columb | Yes | 0.230 | $21.08 | 2026-10-24T23:59:08.008167+00:00 |
-| Military action against Saudi Oil Pipeline (East-Wes | Yes | 0.330 | $15.89 | 2026-10-31T20:59:06.774849+00:00 |
-| Israel military action against Syria by October 31,  | Yes | 0.284 | $15.55 | 2026-10-31T20:59:09.925765+00:00 |
-| Will Republicans lose the Alaska, Iowa, Kansas, Main | Yes | 0.260 | $18.61 | 2026-11-03T23:59:09.836803+00:00 |
-| Israel x Iran ceasefire continues through November 7 | No | 0.180 | $15.88 | 2026-11-08T04:59:07.582186+00:00 |
-| Will Al Ettifaq Saudi Club vs. Al Hilal Saudi Club e | No | 0.300 | $17.22 | 2026-11-07T14:30:11.751533+00:00 |
-| Will Al Ahli Saudi Club vs. Al Taawoun Saudi Club en | No | 0.299 | $19.43 | 2026-11-07T17:30:10.331228+00:00 |
-| Will Ethereum reach $2,600 November 2-8? | Yes | 0.246 | $20.83 | 2026-11-09T05:00:11.929148+00:00 |
-| Will Bitcoin reach $84,000 November 2-8? | Yes | 0.252 | $18.74 | 2026-11-09T05:00:10.500092+00:00 |
-| Will Kai Cenat finish his GTA marathon by November 1 | Yes | 0.170 | $14.59 | 2026-11-11T04:59:09.258779+00:00 |
-| Spread: Bears (-14.5) | Bears | 0.230 | $21.08 | 2026-11-09T01:20:10.011501+00:00 |
-| Game Handicap: BLG (-2.5) vs T1 (+2.5) | Bilibili Gaming | 0.160 | $14.59 | 2026-11-09T04:00:10.049102+00:00 |
+| US x Iran Effective Ceasefire by November 30? | No | 0.230 | $20.93 | 2026-11-30T20:29:09.466800+00:00 |
+| Will Bitcoin reach $62,500 in November? | Yes | 0.220 | $20.42 | 2026-12-01T05:00:10.149373+00:00 |
+| Will it be confirmed that a software or configuratio | Yes | 0.230 | $19.34 | 2026-12-01T04:59:10.841312+00:00 |
+| Exact Score: Any Other Score? | Yes | 0.312 | $13.15 | 2026-12-02T19:30:11.655622+00:00 |
+| Exact Score: Any Other Score? | Yes | 0.330 | $14.59 | 2026-11-29T18:30:12.508233+00:00 |
+| Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-11-29T18:00:13.382926+00:00 |
+| Exact Score: Any Other Score? | Yes | 0.300 | $10.93 | 2026-12-02T19:30:14.167240+00:00 |
+| Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-11-30T20:15:10.275675+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Game Handicap: BLG (-2.5) vs T1 (+2.5) | LOST | -14.59 |
 | Will Max Verstappen win the 2026 F1 Brazilian Grand  | LOST | -17.20 |
+| Spread: Bears (-14.5) | LOST | -21.08 |
 | Spread: Chiefs (-3.5) | LOST | -16.58 |
 | Spread: Colts (-3.5) | LOST | -19.43 |
+| Will Kai Cenat finish his GTA marathon by November 1 | LOST | -14.59 |
 | Will the price of Bitcoin be above $76,000 on Novemb | WON | +44.00 |
 | Exact Score: Any Other Score? | LOST | -10.93 |
 | Will the price of Ethereum be above $2,300 on Novemb | LOST | -19.43 |
@@ -64,10 +63,14 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Game Handicap: DK (-1.5) vs Bilibili Gaming (+1.5) | LOST | -18.61 |
 | US x Iran effective ceasefire continues through Nove | WON | +70.47 |
 | Will the price of Bitcoin be above $82,000 on Novemb | LOST | -11.06 |
+| Will Bitcoin reach $84,000 November 2-8? | LOST | -18.74 |
+| Will Ethereum reach $2,600 November 2-8? | LOST | -20.83 |
 | Will the price of Ethereum be above $2,400 on Novemb | WON | +44.92 |
 | Map Handicap: FAL (-1.5) vs Natus Vincere (+1.5) | LOST | -17.22 |
 | Will the price of Bitcoin be above $78,000 on Novemb | WON | +59.71 |
 | Spread: Paris Saint-Germain FC (-1.5) | WON | +27.23 |
+| Will Al Ahli Saudi Club vs. Al Taawoun Saudi Club en | LOST | -19.43 |
+| Will Al Ettifaq Saudi Club vs. Al Hilal Saudi Club e | LOST | -17.22 |
 | Will Al Qadisiyah Saudi Club vs. Al Fayha Saudi Club | LOST | -19.00 |
 | Game Handicap: T1 (-2.5) vs Karmine Corp (+2.5) | LOST | -16.47 |
 | Will the price of Bitcoin be above $76,000 on Novemb | LOST | -19.43 |
@@ -76,6 +79,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Ethereum be above $2,400 on Novemb | LOST | -18.95 |
 | Will the price of Ethereum be above $2,300 on Novemb | LOST | -21.08 |
 | Will Charles Leclerc win the 2026 F1 Mexican Grand P | LOST | -19.00 |
+| Israel x Iran ceasefire continues through November 7 | LOST | -15.88 |
 | Bitcoin Up or Down on November 1? | LOST | -19.00 |
 | Ethereum Up or Down on November 1? | LOST | -17.20 |
 | Will the price of Ethereum be above $2,300 on Novemb | LOST | -12.62 |
@@ -90,6 +94,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin dip to $78,000 on October 29? | WON | +47.35 |
 | Will the price of Bitcoin be above $78,000 on Octobe | WON | +74.98 |
 | Will Solana dip to $90 in October? | LOST | -18.47 |
+| Will Republicans lose the Alaska, Iowa, Kansas, Main | WON | +52.97 |
 | Will the price of Ethereum be above $2,400 on Octobe | LOST | -17.20 |
 | Will Vitality Win the PGL Masters Bucharest 2026? | LOST | -21.08 |
 | Will Bitcoin dip to $78,000 October 26-November 1? | WON | +37.13 |
@@ -101,19 +106,10 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will commitments to the 1W public sale exceed $60M? | WON | +63.77 |
 | Will Moonshot have the best Chinese AI model at the  | LOST | -16.53 |
 | Will Paris Saint-Germain FC vs. Olympique Lyonnais e | LOST | -14.59 |
+| Israel military action against Syria by October 31,  | LOST | -15.55 |
 | Spread: Cowboys (-10.5) | WON | +36.66 |
 | US x Iran ceasefire continues through October 31? | LOST | -14.59 |
 | Next Astra Model (6.1+) released by October 31, 2026 | LOST | -12.23 |
-| Will Google have the best AI model at the end of Oct | LOST | -11.32 |
-| Will Kimi Antonelli win the 2026 F1 United States Gr | LOST | -17.20 |
-| Will NVIDIA be the largest company in the world by m | WON | +45.78 |
-| Will María Corina Machado enter Venezuela by October | WON | +80.92 |
-| Will there be no next Fable model (5.2+) release by  | LOST | -14.16 |
-| Next Fable Model (5.2+) released by October 31, 2026 | LOST | -14.66 |
-| Bitcoin Up or Down on October 25? | LOST | -19.00 |
-| FC Barcelona vs. Real Madrid CF: Both Teams to Score | LOST | -18.61 |
-| Game Handicap: GEN (-1.5) vs LYON (+1.5) | WON | +33.77 |
-| US-Iran ceasefire continues through the midterms? | WON | +73.09 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -135,7 +131,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | bucket | n | win% | ROI |
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
-| 0.15–0.20 | 131 | 14% | -13% |
-| 0.20–0.25 | 120 | 27% | +18% |
-| 0.25–0.30 | 130 | 25% | -6% |
-| 0.30–0.33 | 100 | 35% | +7% |
+| 0.15–0.20 | 134 | 13% | -16% |
+| 0.20–0.25 | 123 | 26% | +14% |
+| 0.25–0.30 | 134 | 25% | -6% |
+| 0.30–0.33 | 102 | 34% | +5% |
