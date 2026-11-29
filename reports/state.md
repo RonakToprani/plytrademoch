@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-11-29T04:37:34.574972+00:00
+# Poly underdog paper state — 2026-11-29T07:45:37.709327+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **18** ($295.92)  ·  settled **510** (119W / 391L)
+- open **19** ($312.50)  ·  settled **510** (119W / 391L)
 - realized P&L **$-90.57**  ·  ROI **-1.2%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-11-29T04:05:24.150202+00:00
+- last scan: 2026-11-29T07:36:56.591669+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -55,6 +55,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Exact Score: Any Other Score? | Yes | 0.313 | $20.67 | 2026-12-01T20:00:12.479004+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.300 | $11.71 | 2026-11-29T16:15:09.949264+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-02T18:00:10.435130+00:00 |
+| Will Ethereum dip to $1,600 November 23-29? | Yes | 0.300 | $16.58 | 2026-11-30T05:00:11.848519+00:00 |
 
 ## Settled
 | market | result | P&L |
