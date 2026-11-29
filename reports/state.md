@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-11-29T20:19:36.992976+00:00
+# Poly underdog paper state — 2026-11-29T23:28:25.897896+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **22** ($357.29)  ·  settled **511** (119W / 392L)
-- realized P&L **$-101.63**  ·  ROI **-1.3%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-11-29T19:42:24.846480+00:00
+- open **18** ($307.35)  ·  settled **516** (119W / 397L)
+- realized P&L **$-171.83**  ·  ROI **-2.2%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-11-29T23:14:17.581404+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -42,28 +42,29 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin reach $62,500 in November? | Yes | 0.220 | $20.42 | 2026-12-01T05:00:10.149373+00:00 |
 | Will it be confirmed that a software or configuratio | Yes | 0.230 | $19.34 | 2026-12-01T04:59:10.841312+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.312 | $13.15 | 2026-12-02T19:30:11.655622+00:00 |
-| Exact Score: Any Other Score? | Yes | 0.330 | $14.59 | 2026-11-29T18:30:12.508233+00:00 |
-| Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-11-29T18:00:13.382926+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.300 | $10.93 | 2026-12-02T19:30:14.167240+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-11-30T20:15:10.275675+00:00 |
-| Exact Score: Any Other Score? | Yes | 0.300 | $10.93 | 2026-11-29T18:30:10.215446+00:00 |
 | Will Bitcoin dip to $58,000 November 23-29? | Yes | 0.310 | $15.89 | 2026-11-30T05:00:09.324276+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.268 | $20.93 | 2026-11-30T19:45:09.203372+00:00 |
-| Exact Score: Any Other Score? | Yes | 0.280 | $19.43 | 2026-11-29T17:30:10.162204+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.286 | $19.93 | 2026-11-30T17:30:10.959667+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.280 | $19.93 | 2026-12-02T20:15:11.782253+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.313 | $20.67 | 2026-12-01T20:00:12.479004+00:00 |
-| Exact Score: Any Other Score? | Yes | 0.300 | $11.71 | 2026-11-29T16:15:09.949264+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-02T18:00:10.435130+00:00 |
 | Will Ethereum dip to $1,600 November 23-29? | Yes | 0.300 | $16.58 | 2026-11-30T05:00:11.848519+00:00 |
 | Will Ethereum dip to $1,500 in November? | Yes | 0.172 | $14.78 | 2026-12-01T05:00:11.048969+00:00 |
 | Will FK Zemun vs. FK Radnicki 1923 Kragujevac end in | Yes | 0.310 | $16.47 | 2026-11-30T13:00:09.283708+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-05T19:45:09.373842+00:00 |
+| Will Bitcoin dip to $58,000 on November 29? | Yes | 0.250 | $20.26 | 2026-11-30T05:00:10.464225+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
 | Will the price of Bitcoin be above $58,000 on Novemb | LOST | -11.06 |
+| Exact Score: Any Other Score? | LOST | -11.71 |
+| Exact Score: Any Other Score? | LOST | -19.43 |
+| Exact Score: Any Other Score? | LOST | -10.93 |
+| Exact Score: Any Other Score? | LOST | -13.54 |
+| Exact Score: Any Other Score? | LOST | -14.59 |
 | Game Handicap: BLG (-2.5) vs T1 (+2.5) | LOST | -14.59 |
 | Will Max Verstappen win the 2026 F1 Brazilian Grand  | LOST | -17.20 |
 | Spread: Bears (-14.5) | LOST | -21.08 |
@@ -118,11 +119,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | 2026 Balance of Power: R Senate, D House | LOST | -17.92 |
 | Will Trump endorse John Cornyn for TX-Sen by Nov 2 2 | LOST | -15.49 |
 | Will commitments to the 1W public sale exceed $60M? | WON | +63.77 |
-| Will Moonshot have the best Chinese AI model at the  | LOST | -16.53 |
-| Will Paris Saint-Germain FC vs. Olympique Lyonnais e | LOST | -14.59 |
-| Israel military action against Syria by October 31,  | LOST | -15.55 |
-| Spread: Cowboys (-10.5) | WON | +36.66 |
-| US x Iran ceasefire continues through October 31? | LOST | -14.59 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -146,5 +142,5 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 134 | 13% | -16% |
 | 0.20–0.25 | 124 | 26% | +13% |
-| 0.25–0.30 | 134 | 25% | -6% |
-| 0.30–0.33 | 102 | 34% | +5% |
+| 0.25–0.30 | 135 | 24% | -6% |
+| 0.30–0.33 | 106 | 33% | +2% |
