@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-11-29T17:11:48.466579+00:00
+# Poly underdog paper state — 2026-11-29T20:19:36.992976+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **23** ($368.35)  ·  settled **510** (119W / 391L)
-- realized P&L **$-90.57**  ·  ROI **-1.2%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-11-29T16:41:01.175606+00:00
+- open **22** ($357.29)  ·  settled **511** (119W / 392L)
+- realized P&L **$-101.63**  ·  ROI **-1.3%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-11-29T19:42:24.846480+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -56,7 +56,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Exact Score: Any Other Score? | Yes | 0.300 | $11.71 | 2026-11-29T16:15:09.949264+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-02T18:00:10.435130+00:00 |
 | Will Ethereum dip to $1,600 November 23-29? | Yes | 0.300 | $16.58 | 2026-11-30T05:00:11.848519+00:00 |
-| Will the price of Bitcoin be above $58,000 on Novemb | No | 0.203 | $11.06 | 2026-11-29T17:00:10.945710+00:00 |
 | Will Ethereum dip to $1,500 in November? | Yes | 0.172 | $14.78 | 2026-12-01T05:00:11.048969+00:00 |
 | Will FK Zemun vs. FK Radnicki 1923 Kragujevac end in | Yes | 0.310 | $16.47 | 2026-11-30T13:00:09.283708+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-05T19:45:09.373842+00:00 |
@@ -64,6 +63,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will the price of Bitcoin be above $58,000 on Novemb | LOST | -11.06 |
 | Game Handicap: BLG (-2.5) vs T1 (+2.5) | LOST | -14.59 |
 | Will Max Verstappen win the 2026 F1 Brazilian Grand  | LOST | -17.20 |
 | Spread: Bears (-14.5) | LOST | -21.08 |
@@ -123,7 +123,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Israel military action against Syria by October 31,  | LOST | -15.55 |
 | Spread: Cowboys (-10.5) | WON | +36.66 |
 | US x Iran ceasefire continues through October 31? | LOST | -14.59 |
-| Next Astra Model (6.1+) released by October 31, 2026 | LOST | -12.23 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -146,6 +145,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 134 | 13% | -16% |
-| 0.20–0.25 | 123 | 26% | +14% |
+| 0.20–0.25 | 124 | 26% | +13% |
 | 0.25–0.30 | 134 | 25% | -6% |
 | 0.30–0.33 | 102 | 34% | +5% |
