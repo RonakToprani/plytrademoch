@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-11-30T12:02:00.653135+00:00
+# Poly underdog paper state — 2026-11-30T15:10:58.968674+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **16** ($268.16)  ·  settled **519** (119W / 400L)
+- open **17** ($289.09)  ·  settled **519** (119W / 400L)
 - realized P&L **$-224.56**  ·  ROI **-2.8%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-11-30T11:49:29.657376+00:00
+- last scan: 2026-11-30T14:50:42.276328+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -53,6 +53,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will FK Zemun vs. FK Radnicki 1923 Kragujevac end in | Yes | 0.310 | $16.47 | 2026-11-30T13:00:09.283708+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-05T19:45:09.373842+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-05T20:00:11.140861+00:00 |
+| Next Israeli government formed by December 6, 2026? | Yes | 0.210 | $20.93 | 2026-12-07T04:59:10.104805+00:00 |
 
 ## Settled
 | market | result | P&L |
