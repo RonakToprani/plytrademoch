@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-11-30T02:37:11.503605+00:00
+# Poly underdog paper state — 2026-11-30T05:45:24.768654+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **19** ($320.89)  ·  settled **516** (119W / 397L)
-- realized P&L **$-171.83**  ·  ROI **-2.2%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-11-30T02:15:34.748716+00:00
+- open **16** ($268.16)  ·  settled **519** (119W / 400L)
+- realized P&L **$-224.56**  ·  ROI **-2.8%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-11-30T05:16:56.937501+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -44,25 +44,25 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Exact Score: Any Other Score? | Yes | 0.312 | $13.15 | 2026-12-02T19:30:11.655622+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.300 | $10.93 | 2026-12-02T19:30:14.167240+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-11-30T20:15:10.275675+00:00 |
-| Will Bitcoin dip to $58,000 November 23-29? | Yes | 0.310 | $15.89 | 2026-11-30T05:00:09.324276+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.268 | $20.93 | 2026-11-30T19:45:09.203372+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.286 | $19.93 | 2026-11-30T17:30:10.959667+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.280 | $19.93 | 2026-12-02T20:15:11.782253+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.313 | $20.67 | 2026-12-01T20:00:12.479004+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-02T18:00:10.435130+00:00 |
-| Will Ethereum dip to $1,600 November 23-29? | Yes | 0.300 | $16.58 | 2026-11-30T05:00:11.848519+00:00 |
 | Will Ethereum dip to $1,500 in November? | Yes | 0.172 | $14.78 | 2026-12-01T05:00:11.048969+00:00 |
 | Will FK Zemun vs. FK Radnicki 1923 Kragujevac end in | Yes | 0.310 | $16.47 | 2026-11-30T13:00:09.283708+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-05T19:45:09.373842+00:00 |
-| Will Bitcoin dip to $58,000 on November 29? | Yes | 0.250 | $20.26 | 2026-11-30T05:00:10.464225+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-05T20:00:11.140861+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will Bitcoin dip to $58,000 on November 29? | LOST | -20.26 |
 | Will the price of Bitcoin be above $58,000 on Novemb | LOST | -11.06 |
+| Will Ethereum dip to $1,600 November 23-29? | LOST | -16.58 |
 | Exact Score: Any Other Score? | LOST | -11.71 |
 | Exact Score: Any Other Score? | LOST | -19.43 |
+| Will Bitcoin dip to $58,000 November 23-29? | LOST | -15.89 |
 | Exact Score: Any Other Score? | LOST | -10.93 |
 | Exact Score: Any Other Score? | LOST | -13.54 |
 | Exact Score: Any Other Score? | LOST | -14.59 |
@@ -117,9 +117,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $82,000 on Octobe | LOST | -16.52 |
 | Will the price of Ethereum be above $2,400 on Octobe | LOST | -17.20 |
 | Will Trump speak to Ahmed al-Sharaa by October 31? | LOST | -10.93 |
-| 2026 Balance of Power: R Senate, D House | LOST | -17.92 |
-| Will Trump endorse John Cornyn for TX-Sen by Nov 2 2 | LOST | -15.49 |
-| Will commitments to the 1W public sale exceed $60M? | WON | +63.77 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -143,5 +140,5 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 134 | 13% | -16% |
 | 0.20–0.25 | 124 | 26% | +13% |
-| 0.25–0.30 | 135 | 24% | -6% |
-| 0.30–0.33 | 106 | 33% | +2% |
+| 0.25–0.30 | 136 | 24% | -7% |
+| 0.30–0.33 | 108 | 32% | -0% |
