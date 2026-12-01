@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-01T06:53:32.766297+00:00
+# Poly underdog paper state — 2026-12-01T09:59:40.575979+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,16 +30,15 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **13** ($212.58)  ·  settled **525** (119W / 406L)
-- realized P&L **$-330.63**  ·  ROI **-4.1%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-01T06:27:59.726409+00:00
+- open **12** ($193.24)  ·  settled **526** (119W / 407L)
+- realized P&L **$-349.97**  ·  ROI **-4.4%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-12-01T09:29:20.182973+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
 |---|---|---|---|---|
 | Will Elif Eralp be the next Governing Mayor of Berli | No | 0.304 | $16.52 | 2026-09-20T23:59:07.655567+00:00 |
 | US x Iran Effective Ceasefire by November 30? | No | 0.230 | $20.93 | 2026-11-30T20:29:09.466800+00:00 |
-| Will it be confirmed that a software or configuratio | Yes | 0.230 | $19.34 | 2026-12-01T04:59:10.841312+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.312 | $13.15 | 2026-12-02T19:30:11.655622+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.300 | $10.93 | 2026-12-02T19:30:14.167240+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.280 | $19.93 | 2026-12-02T20:15:11.782253+00:00 |
@@ -68,6 +67,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Exact Score: Any Other Score? | LOST | -13.54 |
 | Exact Score: Any Other Score? | LOST | -13.54 |
 | Exact Score: Any Other Score? | LOST | -14.59 |
+| Will it be confirmed that a software or configuratio | LOST | -19.34 |
 | Will Bitcoin reach $62,500 in November? | LOST | -20.42 |
 | Game Handicap: BLG (-2.5) vs T1 (+2.5) | LOST | -14.59 |
 | Will Max Verstappen win the 2026 F1 Brazilian Grand  | LOST | -17.20 |
@@ -113,7 +113,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin dip to $78,000 on October 29? | WON | +47.35 |
 | Will the price of Bitcoin be above $78,000 on Octobe | WON | +74.98 |
 | Will Solana dip to $90 in October? | LOST | -18.47 |
-| Will Republicans lose the Alaska, Iowa, Kansas, Main | WON | +52.97 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -136,6 +135,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 135 | 13% | -16% |
-| 0.20–0.25 | 125 | 26% | +12% |
+| 0.20–0.25 | 126 | 25% | +11% |
 | 0.25–0.30 | 138 | 24% | -9% |
 | 0.30–0.33 | 110 | 32% | -2% |
