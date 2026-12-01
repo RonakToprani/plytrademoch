@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-01T16:12:50.144813+00:00
+# Poly underdog paper state — 2026-12-01T19:20:51.801851+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **12** ($193.24)  ·  settled **526** (119W / 407L)
-- realized P&L **$-349.97**  ·  ROI **-4.4%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-01T16:01:57.028843+00:00
+- open **12** ($196.98)  ·  settled **527** (119W / 408L)
+- realized P&L **$-366.65**  ·  ROI **-4.6%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-12-01T19:03:12.391886+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -47,12 +47,13 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-05T19:45:09.373842+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-05T20:00:11.140861+00:00 |
 | Next Israeli government formed by December 6, 2026? | Yes | 0.210 | $20.93 | 2026-12-07T04:59:10.104805+00:00 |
-| Will the price of Bitcoin be above $58,000 on Decemb | No | 0.300 | $16.68 | 2026-12-01T17:00:10.556842+00:00 |
 | Will Trump speak to Volodymyr Zelenskyy by November  | Yes | 0.169 | $12.88 | 2026-12-01T04:59:10.449377+00:00 |
+| Will Bitcoin dip to $56,000 November 30-December 6? | Yes | 0.210 | $20.42 | 2026-12-07T05:00:09.462241+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will the price of Bitcoin be above $58,000 on Decemb | LOST | -16.68 |
 | Will Bitcoin dip to $58,000 on November 29? | LOST | -20.26 |
 | Will FK Zemun vs. FK Radnicki 1923 Kragujevac end in | LOST | -16.47 |
 | Will Ethereum dip to $1,500 in November? | LOST | -14.78 |
@@ -112,7 +113,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Vivek Ramaswamy pull the Amy Acton mother ad? | WON | +55.86 |
 | Will Bitcoin dip to $78,000 on October 29? | WON | +47.35 |
 | Will the price of Bitcoin be above $78,000 on Octobe | WON | +74.98 |
-| Will Solana dip to $90 in October? | LOST | -18.47 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -137,4 +137,4 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | 0.15–0.20 | 135 | 13% | -16% |
 | 0.20–0.25 | 126 | 25% | +11% |
 | 0.25–0.30 | 138 | 24% | -9% |
-| 0.30–0.33 | 110 | 32% | -2% |
+| 0.30–0.33 | 111 | 32% | -3% |
