@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-02T14:03:23.472680+00:00
+# Poly underdog paper state — 2026-12-02T17:10:22.624465+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **11** ($176.31)  ·  settled **528** (119W / 409L)
+- open **12** ($189.85)  ·  settled **528** (119W / 409L)
 - realized P&L **$-387.32**  ·  ROI **-4.8%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-02T13:41:05.299199+00:00
+- last scan: 2026-12-02T16:42:24.719561+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -48,6 +48,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Next Israeli government formed by December 6, 2026? | Yes | 0.210 | $20.93 | 2026-12-07T04:59:10.104805+00:00 |
 | Will Trump speak to Volodymyr Zelenskyy by November  | Yes | 0.169 | $12.88 | 2026-12-01T04:59:10.449377+00:00 |
 | Will Bitcoin dip to $56,000 November 30-December 6? | Yes | 0.210 | $20.42 | 2026-12-07T05:00:09.462241+00:00 |
+| Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-05T20:00:11.191168+00:00 |
 
 ## Settled
 | market | result | P&L |
