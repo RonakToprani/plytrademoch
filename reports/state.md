@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-01T22:27:43.065984+00:00
+# Poly underdog paper state — 2026-12-02T01:33:59.191155+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **12** ($196.98)  ·  settled **527** (119W / 408L)
-- realized P&L **$-366.65**  ·  ROI **-4.6%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-01T22:04:29.045493+00:00
+- open **11** ($176.31)  ·  settled **528** (119W / 409L)
+- realized P&L **$-387.32**  ·  ROI **-4.8%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-12-02T01:05:43.400303+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -42,7 +42,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Exact Score: Any Other Score? | Yes | 0.312 | $13.15 | 2026-12-02T19:30:11.655622+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.300 | $10.93 | 2026-12-02T19:30:14.167240+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.280 | $19.93 | 2026-12-02T20:15:11.782253+00:00 |
-| Exact Score: Any Other Score? | Yes | 0.313 | $20.67 | 2026-12-01T20:00:12.479004+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-02T18:00:10.435130+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-05T19:45:09.373842+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-05T20:00:11.140861+00:00 |
@@ -60,6 +59,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $58,000 on Novemb | LOST | -11.06 |
 | Will Ethereum dip to $1,600 November 23-29? | LOST | -16.58 |
 | Exact Score: Any Other Score? | LOST | -11.71 |
+| Exact Score: Any Other Score? | LOST | -20.67 |
 | Exact Score: Any Other Score? | LOST | -19.93 |
 | Exact Score: Any Other Score? | LOST | -19.43 |
 | Exact Score: Any Other Score? | LOST | -20.93 |
@@ -112,7 +112,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin reach $82,000 October 26-November 1? | LOST | -20.42 |
 | Will Vivek Ramaswamy pull the Amy Acton mother ad? | WON | +55.86 |
 | Will Bitcoin dip to $78,000 on October 29? | WON | +47.35 |
-| Will the price of Bitcoin be above $78,000 on Octobe | WON | +74.98 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -137,4 +136,4 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | 0.15–0.20 | 135 | 13% | -16% |
 | 0.20–0.25 | 126 | 25% | +11% |
 | 0.25–0.30 | 138 | 24% | -9% |
-| 0.30–0.33 | 111 | 32% | -3% |
+| 0.30–0.33 | 112 | 31% | -4% |
