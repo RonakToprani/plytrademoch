@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-03T08:48:58.738482+00:00
+# Poly underdog paper state — 2026-12-03T11:57:23.242959+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **13** ($205.05)  ·  settled **533** (120W / 413L)
+- open **16** ($258.19)  ·  settled **533** (120W / 413L)
 - realized P&L **$-368.05**  ·  ROI **-4.5%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-03T08:18:52.044126+00:00
+- last scan: 2026-12-03T11:20:08.843920+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -50,6 +50,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $56,000 on Decemb | No | 0.191 | $15.23 | 2026-12-03T17:00:09.607166+00:00 |
 | Will the price of Bitcoin be above $54,000 on Decemb | No | 0.188 | $17.60 | 2026-12-04T17:00:10.483105+00:00 |
 | Will Bitcoin dip to $52,000 November 30-December 6? | Yes | 0.276 | $17.36 | 2026-12-07T05:00:10.024667+00:00 |
+| Will the price of Bitcoin be above $54,000 on Decemb | No | 0.274 | $18.06 | 2026-12-05T17:00:09.917585+00:00 |
+| Will the price of Ethereum be above $1,500 on Decemb | No | 0.275 | $18.52 | 2026-12-03T17:00:09.601827+00:00 |
+| Will Bitcoin dip to $52,000 on December 3? | No | 0.303 | $16.56 | 2026-12-04T05:00:09.677257+00:00 |
 
 ## Settled
 | market | result | P&L |
