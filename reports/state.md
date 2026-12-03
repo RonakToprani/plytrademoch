@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-03T02:33:01.656238+00:00
+# Poly underdog paper state — 2026-12-03T05:41:27.470699+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **10** ($160.62)  ·  settled **532** (119W / 413L)
+- open **11** ($175.28)  ·  settled **532** (119W / 413L)
 - realized P&L **$-444.87**  ·  ROI **-5.5%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-03T02:16:22.898298+00:00
+- last scan: 2026-12-03T05:17:36.784163+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -47,6 +47,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-05T20:00:11.191168+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.327 | $14.78 | 2026-12-04T19:45:09.944413+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-08T20:00:11.606253+00:00 |
+| US x Iran effective ceasefire continues through Dece | No | 0.330 | $14.66 | 2026-12-07T20:29:11.112606+00:00 |
 
 ## Settled
 | market | result | P&L |
