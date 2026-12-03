@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-03T05:41:27.470699+00:00
+# Poly underdog paper state — 2026-12-03T08:48:58.738482+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **11** ($175.28)  ·  settled **532** (119W / 413L)
-- realized P&L **$-444.87**  ·  ROI **-5.5%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-03T05:17:36.784163+00:00
+- open **13** ($205.05)  ·  settled **533** (120W / 413L)
+- realized P&L **$-368.05**  ·  ROI **-4.5%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-12-03T08:18:52.044126+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -43,15 +43,18 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-05T20:00:11.140861+00:00 |
 | Next Israeli government formed by December 6, 2026? | Yes | 0.210 | $20.93 | 2026-12-07T04:59:10.104805+00:00 |
 | Will Trump speak to Volodymyr Zelenskyy by November  | Yes | 0.169 | $12.88 | 2026-12-01T04:59:10.449377+00:00 |
-| Will Bitcoin dip to $56,000 November 30-December 6? | Yes | 0.210 | $20.42 | 2026-12-07T05:00:09.462241+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-05T20:00:11.191168+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.327 | $14.78 | 2026-12-04T19:45:09.944413+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-08T20:00:11.606253+00:00 |
 | US x Iran effective ceasefire continues through Dece | No | 0.330 | $14.66 | 2026-12-07T20:29:11.112606+00:00 |
+| Will the price of Bitcoin be above $56,000 on Decemb | No | 0.191 | $15.23 | 2026-12-03T17:00:09.607166+00:00 |
+| Will the price of Bitcoin be above $54,000 on Decemb | No | 0.188 | $17.60 | 2026-12-04T17:00:10.483105+00:00 |
+| Will Bitcoin dip to $52,000 November 30-December 6? | Yes | 0.276 | $17.36 | 2026-12-07T05:00:10.024667+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will Bitcoin dip to $56,000 November 30-December 6? | WON | +76.82 |
 | Will the price of Bitcoin be above $58,000 on Decemb | LOST | -16.68 |
 | Will Bitcoin dip to $58,000 on November 29? | LOST | -20.26 |
 | Will FK Zemun vs. FK Radnicki 1923 Kragujevac end in | LOST | -16.47 |
@@ -111,7 +114,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Spread: Rams (-14.5) | WON | +58.29 |
 | Will Bitcoin dip to $76,000 on October 30? | LOST | -15.88 |
 | Will the price of Bitcoin be above $76,000 on Octobe | LOST | -18.44 |
-| Will Ethereum dip to $2,100 October 26-November 1? | LOST | -20.10 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -134,6 +136,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 135 | 13% | -16% |
-| 0.20–0.25 | 126 | 25% | +11% |
+| 0.20–0.25 | 127 | 26% | +15% |
 | 0.25–0.30 | 139 | 24% | -10% |
 | 0.30–0.33 | 115 | 30% | -6% |
