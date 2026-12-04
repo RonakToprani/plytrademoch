@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-03T21:22:21.617165+00:00
+# Poly underdog paper state — 2026-12-04T00:29:16.581829+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **15** ($232.33)  ·  settled **537** (122W / 415L)
+- open **16** ($243.26)  ·  settled **537** (122W / 415L)
 - realized P&L **$-292.91**  ·  ROI **-3.6%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-03T20:54:18.940377+00:00
+- last scan: 2026-12-03T23:55:37.668376+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -52,6 +52,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin dip to $50,000 November 30-December 6? | No | 0.216 | $14.20 | 2026-12-07T05:00:09.665247+00:00 |
 | Will the price of Bitcoin be above $54,000 on Decemb | Yes | 0.312 | $16.68 | 2026-12-06T17:00:10.668022+00:00 |
 | Will the Bank of Canada increase the target for the  | No | 0.160 | $10.93 | 2026-12-09T00:00:11.039333+00:00 |
+| Exact Score: Any Other Score? | Yes | 0.300 | $10.93 | 2026-12-05T20:30:11.347304+00:00 |
 
 ## Settled
 | market | result | P&L |
