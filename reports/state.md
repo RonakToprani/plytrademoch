@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-05T20:16:38.615968+00:00
+# Poly underdog paper state — 2026-12-05T23:24:08.310758+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,19 +30,16 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **16** ($250.04)  ·  settled **547** (127W / 420L)
-- realized P&L **$-66.05**  ·  ROI **-0.8%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-05T19:43:56.924191+00:00
+- open **13** ($209.42)  ·  settled **550** (127W / 423L)
+- realized P&L **$-106.67**  ·  ROI **-1.3%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-12-05T23:15:28.507791+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
 |---|---|---|---|---|
 | Will Elif Eralp be the next Governing Mayor of Berli | No | 0.304 | $16.52 | 2026-09-20T23:59:07.655567+00:00 |
 | US x Iran Effective Ceasefire by November 30? | No | 0.230 | $20.93 | 2026-11-30T20:29:09.466800+00:00 |
-| Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-05T19:45:09.373842+00:00 |
-| Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-05T20:00:11.140861+00:00 |
 | Next Israeli government formed by December 6, 2026? | Yes | 0.210 | $20.93 | 2026-12-07T04:59:10.104805+00:00 |
-| Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-05T20:00:11.191168+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-08T20:00:11.606253+00:00 |
 | US x Iran effective ceasefire continues through Dece | No | 0.330 | $14.66 | 2026-12-07T20:29:11.112606+00:00 |
 | Will the price of Bitcoin be above $54,000 on Decemb | Yes | 0.312 | $16.68 | 2026-12-06T17:00:10.668022+00:00 |
@@ -70,10 +67,13 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $54,000 on Decemb | WON | +75.92 |
 | Will the price of Bitcoin be above $56,000 on Decemb | WON | +64.68 |
 | Exact Score: Any Other Score? | LOST | -14.78 |
+| Exact Score: Any Other Score? | LOST | -13.54 |
 | Will Bitcoin dip to $56,000 November 30-December 6? | WON | +76.82 |
 | Will Trump speak to Volodymyr Zelenskyy by November  | LOST | -12.88 |
 | Will the price of Bitcoin be above $58,000 on Decemb | LOST | -16.68 |
+| Exact Score: Any Other Score? | LOST | -13.54 |
 | Will Bitcoin dip to $58,000 on November 29? | LOST | -20.26 |
+| Exact Score: Any Other Score? | LOST | -13.54 |
 | Will FK Zemun vs. FK Radnicki 1923 Kragujevac end in | LOST | -16.47 |
 | Will Ethereum dip to $1,500 in November? | LOST | -14.78 |
 | Will the price of Bitcoin be above $58,000 on Novemb | LOST | -11.06 |
@@ -114,9 +114,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $78,000 on Novemb | WON | +59.71 |
 | Spread: Paris Saint-Germain FC (-1.5) | WON | +27.23 |
 | Will Al Ahli Saudi Club vs. Al Taawoun Saudi Club en | LOST | -19.43 |
-| Will Al Ettifaq Saudi Club vs. Al Hilal Saudi Club e | LOST | -17.22 |
-| Will Al Qadisiyah Saudi Club vs. Al Fayha Saudi Club | LOST | -19.00 |
-| Game Handicap: T1 (-2.5) vs Karmine Corp (+2.5) | LOST | -16.47 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -141,4 +138,4 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | 0.15–0.20 | 140 | 16% | -1% |
 | 0.20–0.25 | 129 | 26% | +13% |
 | 0.25–0.30 | 144 | 25% | -5% |
-| 0.30–0.33 | 117 | 30% | -8% |
+| 0.30–0.33 | 120 | 29% | -10% |
