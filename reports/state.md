@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-05T17:08:37.807010+00:00
+# Poly underdog paper state — 2026-12-05T20:16:38.615968+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **17** ($275.74)  ·  settled **545** (126W / 419L)
-- realized P&L **$-92.70**  ·  ROI **-1.1%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-05T16:42:34.775094+00:00
+- open **16** ($250.04)  ·  settled **547** (127W / 420L)
+- realized P&L **$-66.05**  ·  ROI **-0.8%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-12-05T19:43:56.924191+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -45,19 +45,19 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-05T20:00:11.191168+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-08T20:00:11.606253+00:00 |
 | US x Iran effective ceasefire continues through Dece | No | 0.330 | $14.66 | 2026-12-07T20:29:11.112606+00:00 |
-| Will the price of Bitcoin be above $54,000 on Decemb | No | 0.274 | $18.06 | 2026-12-05T17:00:09.917585+00:00 |
 | Will the price of Bitcoin be above $54,000 on Decemb | Yes | 0.312 | $16.68 | 2026-12-06T17:00:10.668022+00:00 |
 | Will the Bank of Canada increase the target for the  | No | 0.160 | $10.93 | 2026-12-09T00:00:11.039333+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.300 | $10.93 | 2026-12-05T20:30:11.347304+00:00 |
 | Will the price of Bitcoin be above $52,000 on Decemb | Yes | 0.325 | $16.64 | 2026-12-07T17:00:10.340919+00:00 |
-| Will the price of Ethereum be above $1,500 on Decemb | Yes | 0.247 | $21.18 | 2026-12-05T17:00:10.796922+00:00 |
 | Will Bitcoin dip to $40,000 November 30-December 6? | Yes | 0.304 | $16.66 | 2026-12-07T05:00:09.367090+00:00 |
 | Will Ethereum dip to $1,100 November 30-December 6? | Yes | 0.325 | $16.79 | 2026-12-07T05:00:10.421789+00:00 |
 | Will Bitcoin dip to $39,000 on December 5? | Yes | 0.273 | $20.67 | 2026-12-06T05:00:10.700051+00:00 |
+| Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-09T20:00:10.562141+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will the price of Ethereum be above $1,500 on Decemb | LOST | -21.18 |
 | Will Bitcoin dip to $42,000 November 30-December 6? | WON | +72.85 |
 | Will Bitcoin dip to $48,000 November 30-December 6? | LOST | -21.13 |
 | Will Bitcoin dip to $47,000 on December 4? | WON | +67.70 |
@@ -65,6 +65,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin dip to $50,000 November 30-December 6? | LOST | -14.20 |
 | Will Bitcoin dip to $52,000 on December 3? | LOST | -16.56 |
 | Will the price of Ethereum be above $1,500 on Decemb | LOST | -18.52 |
+| Will the price of Bitcoin be above $54,000 on Decemb | WON | +47.83 |
 | Will Bitcoin dip to $52,000 November 30-December 6? | WON | +45.54 |
 | Will the price of Bitcoin be above $54,000 on Decemb | WON | +75.92 |
 | Will the price of Bitcoin be above $56,000 on Decemb | WON | +64.68 |
@@ -116,8 +117,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Al Ettifaq Saudi Club vs. Al Hilal Saudi Club e | LOST | -17.22 |
 | Will Al Qadisiyah Saudi Club vs. Al Fayha Saudi Club | LOST | -19.00 |
 | Game Handicap: T1 (-2.5) vs Karmine Corp (+2.5) | LOST | -16.47 |
-| Will the price of Bitcoin be above $76,000 on Novemb | LOST | -19.43 |
-| Will Bitcoin dip to $76,000 on November 2? | LOST | -18.47 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -140,6 +139,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 140 | 16% | -1% |
-| 0.20–0.25 | 128 | 26% | +14% |
-| 0.25–0.30 | 143 | 24% | -7% |
+| 0.20–0.25 | 129 | 26% | +13% |
+| 0.25–0.30 | 144 | 25% | -5% |
 | 0.30–0.33 | 117 | 30% | -8% |
