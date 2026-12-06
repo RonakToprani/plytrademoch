@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-06T11:55:55.599209+00:00
+# Poly underdog paper state — 2026-12-06T15:01:57.919340+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **12** ($198.24)  ·  settled **552** (127W / 425L)
+- open **13** ($219.37)  ·  settled **552** (127W / 425L)
 - realized P&L **$-138.27**  ·  ROI **-1.6%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-06T11:20:49.056861+00:00
+- last scan: 2026-12-06T14:52:18.600969+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -49,6 +49,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Ethereum dip to $1,100 November 30-December 6? | Yes | 0.325 | $16.79 | 2026-12-07T05:00:10.421789+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-09T20:00:10.562141+00:00 |
 | Government shutdown by December 12? | Yes | 0.229 | $20.42 | 2026-12-13T04:59:09.402563+00:00 |
+| Will Max Verstappen win the 2026 F1 Abu Dhabi Grand  | Yes | 0.153 | $21.13 | 2026-12-13T13:00:11.045004+00:00 |
 
 ## Settled
 | market | result | P&L |
