@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-06T05:38:49.515758+00:00
+# Poly underdog paper state — 2026-12-06T08:47:04.602881+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **13** ($218.91)  ·  settled **551** (127W / 424L)
-- realized P&L **$-117.60**  ·  ROI **-1.4%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-06T05:17:50.596635+00:00
+- open **12** ($198.24)  ·  settled **552** (127W / 425L)
+- realized P&L **$-138.27**  ·  ROI **-1.6%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-12-06T08:19:31.910652+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -47,13 +47,13 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $52,000 on Decemb | Yes | 0.325 | $16.64 | 2026-12-07T17:00:10.340919+00:00 |
 | Will Bitcoin dip to $40,000 November 30-December 6? | Yes | 0.304 | $16.66 | 2026-12-07T05:00:09.367090+00:00 |
 | Will Ethereum dip to $1,100 November 30-December 6? | Yes | 0.325 | $16.79 | 2026-12-07T05:00:10.421789+00:00 |
-| Will Bitcoin dip to $39,000 on December 5? | Yes | 0.273 | $20.67 | 2026-12-06T05:00:10.700051+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-09T20:00:10.562141+00:00 |
 | Government shutdown by December 12? | Yes | 0.229 | $20.42 | 2026-12-13T04:59:09.402563+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will Bitcoin dip to $39,000 on December 5? | LOST | -20.67 |
 | Will the price of Ethereum be above $1,500 on Decemb | LOST | -21.18 |
 | Will Bitcoin dip to $42,000 November 30-December 6? | WON | +72.85 |
 | Will Bitcoin dip to $48,000 November 30-December 6? | LOST | -21.13 |
@@ -113,7 +113,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Ethereum be above $2,400 on Novemb | WON | +44.92 |
 | Map Handicap: FAL (-1.5) vs Natus Vincere (+1.5) | LOST | -17.22 |
 | Will the price of Bitcoin be above $78,000 on Novemb | WON | +59.71 |
-| Spread: Paris Saint-Germain FC (-1.5) | WON | +27.23 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -137,5 +136,5 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 140 | 16% | -1% |
 | 0.20–0.25 | 129 | 26% | +13% |
-| 0.25–0.30 | 144 | 25% | -5% |
+| 0.25–0.30 | 145 | 25% | -6% |
 | 0.30–0.33 | 121 | 29% | -10% |
