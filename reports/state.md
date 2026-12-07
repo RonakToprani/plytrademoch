@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-07T16:03:22.302776+00:00
+# Poly underdog paper state — 2026-12-07T19:10:07.666953+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **12** ($184.87)  ·  settled **558** (128W / 430L)
-- realized P&L **$-108.76**  ·  ROI **-1.3%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-07T15:32:40.325252+00:00
+- open **11** ($168.23)  ·  settled **559** (128W / 431L)
+- realized P&L **$-125.40**  ·  ROI **-1.5%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-12-07T18:33:51.229901+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -42,7 +42,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-08T20:00:11.606253+00:00 |
 | US x Iran effective ceasefire continues through Dece | No | 0.330 | $14.66 | 2026-12-07T20:29:11.112606+00:00 |
 | Will the Bank of Canada increase the target for the  | No | 0.160 | $10.93 | 2026-12-09T00:00:11.039333+00:00 |
-| Will the price of Bitcoin be above $52,000 on Decemb | Yes | 0.325 | $16.64 | 2026-12-07T17:00:10.340919+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-09T20:00:10.562141+00:00 |
 | Government shutdown by December 12? | Yes | 0.229 | $20.42 | 2026-12-13T04:59:09.402563+00:00 |
 | Will the price of Bitcoin be above $50,000 on Decemb | Yes | 0.153 | $11.32 | 2026-12-08T17:00:11.258569+00:00 |
@@ -62,6 +61,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin dip to $42,000 November 30-December 6? | WON | +72.85 |
 | Will Bitcoin dip to $48,000 November 30-December 6? | LOST | -21.13 |
 | Will Bitcoin dip to $47,000 on December 4? | WON | +67.70 |
+| Will the price of Bitcoin be above $52,000 on Decemb | LOST | -16.64 |
 | Will Ethereum dip to $1,400 November 30-December 6? | WON | +46.73 |
 | Exact Score: Any Other Score? | LOST | -10.93 |
 | Will the price of Bitcoin be above $54,000 on Decemb | LOST | -16.68 |
@@ -112,7 +112,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Ethereum be above $2,300 on Novemb | LOST | -19.43 |
 | Will the price of Bitcoin be above $78,000 on Novemb | LOST | -17.22 |
 | Game Handicap: DK (-1.5) vs Bilibili Gaming (+1.5) | LOST | -18.61 |
-| US x Iran effective ceasefire continues through Nove | WON | +70.47 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -137,4 +136,4 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | 0.15–0.20 | 141 | 16% | +6% |
 | 0.20–0.25 | 130 | 25% | +12% |
 | 0.25–0.30 | 146 | 25% | -7% |
-| 0.30–0.33 | 124 | 28% | -12% |
+| 0.30–0.33 | 125 | 28% | -13% |
