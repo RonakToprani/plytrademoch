@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-07T12:55:18.498557+00:00
+# Poly underdog paper state — 2026-12-07T16:03:22.302776+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **11** ($169.96)  ·  settled **558** (128W / 430L)
+- open **12** ($184.87)  ·  settled **558** (128W / 430L)
 - realized P&L **$-108.76**  ·  ROI **-1.3%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-07T12:31:27.761471+00:00
+- last scan: 2026-12-07T15:32:40.325252+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -48,6 +48,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $50,000 on Decemb | Yes | 0.153 | $11.32 | 2026-12-08T17:00:11.258569+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-10T20:00:09.327162+00:00 |
 | Netanyahu out by December 13, 2026? | No | 0.270 | $17.92 | 2026-12-14T04:59:11.622993+00:00 |
+| Will the Swiss National Bank make no change to the S | No | 0.187 | $14.91 | 2026-12-10T00:00:11.300769+00:00 |
 
 ## Settled
 | market | result | P&L |
