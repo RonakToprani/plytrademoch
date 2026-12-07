@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-07T06:40:22.114179+00:00
+# Poly underdog paper state — 2026-12-07T09:48:23.910997+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,16 +30,15 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **12** ($190.89)  ·  settled **557** (128W / 429L)
-- realized P&L **$-87.83**  ·  ROI **-1.0%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-07T06:28:53.987089+00:00
+- open **11** ($169.96)  ·  settled **558** (128W / 430L)
+- realized P&L **$-108.76**  ·  ROI **-1.3%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-12-07T09:30:14.350906+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
 |---|---|---|---|---|
 | Will Elif Eralp be the next Governing Mayor of Berli | No | 0.304 | $16.52 | 2026-09-20T23:59:07.655567+00:00 |
 | US x Iran Effective Ceasefire by November 30? | No | 0.230 | $20.93 | 2026-11-30T20:29:09.466800+00:00 |
-| Next Israeli government formed by December 6, 2026? | Yes | 0.210 | $20.93 | 2026-12-07T04:59:10.104805+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-08T20:00:11.606253+00:00 |
 | US x Iran effective ceasefire continues through Dece | No | 0.330 | $14.66 | 2026-12-07T20:29:11.112606+00:00 |
 | Will the Bank of Canada increase the target for the  | No | 0.160 | $10.93 | 2026-12-09T00:00:11.039333+00:00 |
@@ -77,6 +76,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin dip to $56,000 November 30-December 6? | WON | +76.82 |
 | Will Trump speak to Volodymyr Zelenskyy by November  | LOST | -12.88 |
 | Will the price of Bitcoin be above $58,000 on Decemb | LOST | -16.68 |
+| Next Israeli government formed by December 6, 2026? | LOST | -20.93 |
 | Exact Score: Any Other Score? | LOST | -13.54 |
 | Will Bitcoin dip to $58,000 on November 29? | LOST | -20.26 |
 | Exact Score: Any Other Score? | LOST | -13.54 |
@@ -112,7 +112,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $78,000 on Novemb | LOST | -17.22 |
 | Game Handicap: DK (-1.5) vs Bilibili Gaming (+1.5) | LOST | -18.61 |
 | US x Iran effective ceasefire continues through Nove | WON | +70.47 |
-| Will the price of Bitcoin be above $82,000 on Novemb | LOST | -11.06 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -135,6 +134,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 141 | 16% | +6% |
-| 0.20–0.25 | 129 | 26% | +13% |
+| 0.20–0.25 | 130 | 25% | +12% |
 | 0.25–0.30 | 146 | 25% | -7% |
 | 0.30–0.33 | 124 | 28% | -12% |
