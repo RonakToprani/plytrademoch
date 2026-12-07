@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-06T21:16:53.622517+00:00
+# Poly underdog paper state — 2026-12-07T00:23:37.172998+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **11** ($181.56)  ·  settled **554** (128W / 426L)
+- open **12** ($198.24)  ·  settled **554** (128W / 426L)
 - realized P&L **$-37.70**  ·  ROI **-0.4%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-06T20:54:51.660965+00:00
+- last scan: 2026-12-06T23:56:07.936126+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -48,6 +48,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Ethereum dip to $1,100 November 30-December 6? | Yes | 0.325 | $16.79 | 2026-12-07T05:00:10.421789+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-09T20:00:10.562141+00:00 |
 | Government shutdown by December 12? | Yes | 0.229 | $20.42 | 2026-12-13T04:59:09.402563+00:00 |
+| Will Bitcoin reach $48,000 on December 6? | Yes | 0.290 | $16.68 | 2026-12-07T05:00:07.658481+00:00 |
 
 ## Settled
 | market | result | P&L |
