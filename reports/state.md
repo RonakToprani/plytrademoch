@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-08T17:01:32.636730+00:00
+# Poly underdog paper state — 2026-12-08T20:08:26.386251+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **14** ($225.30)  ·  settled **559** (128W / 431L)
-- realized P&L **$-125.40**  ·  ROI **-1.5%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-08T16:43:22.637571+00:00
+- open **12** ($196.76)  ·  settled **561** (129W / 432L)
+- realized P&L **$-95.45**  ·  ROI **-1.1%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-12-08T19:44:36.177498+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -44,17 +44,17 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the Bank of Canada increase the target for the  | No | 0.160 | $10.93 | 2026-12-09T00:00:11.039333+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-09T20:00:10.562141+00:00 |
 | Government shutdown by December 12? | Yes | 0.229 | $20.42 | 2026-12-13T04:59:09.402563+00:00 |
-| Will the price of Bitcoin be above $50,000 on Decemb | Yes | 0.153 | $11.32 | 2026-12-08T17:00:11.258569+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-10T20:00:09.327162+00:00 |
 | Netanyahu out by December 13, 2026? | No | 0.270 | $17.92 | 2026-12-14T04:59:11.622993+00:00 |
 | Will the Swiss National Bank make no change to the S | No | 0.187 | $14.91 | 2026-12-10T00:00:11.300769+00:00 |
 | Will FURIA Win the PGL Major Singapore 2026? | Yes | 0.210 | $19.43 | 2026-12-15T04:59:10.719512+00:00 |
 | Will FC Barcelona vs. Manchester City FC end in a dr | Yes | 0.220 | $20.42 | 2026-12-08T20:00:11.019199+00:00 |
-| Will Gukesh Dommaraju vs. Javokhir Sindarov end in a | No | 0.294 | $17.22 | 2026-12-15T14:00:10.373991+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will Gukesh Dommaraju vs. Javokhir Sindarov end in a | WON | +41.27 |
+| Will the price of Bitcoin be above $50,000 on Decemb | LOST | -11.32 |
 | Will Bitcoin reach $48,000 on December 6? | LOST | -16.68 |
 | Will Max Verstappen win the 2026 F1 Abu Dhabi Grand  | WON | +117.25 |
 | Will Bitcoin dip to $39,000 on December 5? | LOST | -20.67 |
@@ -113,8 +113,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $76,000 on Novemb | WON | +44.00 |
 | Exact Score: Any Other Score? | LOST | -10.93 |
 | Will the price of Ethereum be above $2,300 on Novemb | LOST | -19.43 |
-| Will the price of Bitcoin be above $78,000 on Novemb | LOST | -17.22 |
-| Game Handicap: DK (-1.5) vs Bilibili Gaming (+1.5) | LOST | -18.61 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -136,7 +134,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | bucket | n | win% | ROI |
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
-| 0.15–0.20 | 141 | 16% | +6% |
+| 0.15–0.20 | 142 | 16% | +5% |
 | 0.20–0.25 | 130 | 25% | +12% |
-| 0.25–0.30 | 146 | 25% | -7% |
+| 0.25–0.30 | 147 | 25% | -5% |
 | 0.30–0.33 | 125 | 28% | -13% |
