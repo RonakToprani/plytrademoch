@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-08T13:53:34.918454+00:00
+# Poly underdog paper state — 2026-12-08T17:01:32.636730+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **13** ($208.08)  ·  settled **559** (128W / 431L)
+- open **14** ($225.30)  ·  settled **559** (128W / 431L)
 - realized P&L **$-125.40**  ·  ROI **-1.5%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-08T13:42:02.989257+00:00
+- last scan: 2026-12-08T16:43:22.637571+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -50,6 +50,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the Swiss National Bank make no change to the S | No | 0.187 | $14.91 | 2026-12-10T00:00:11.300769+00:00 |
 | Will FURIA Win the PGL Major Singapore 2026? | Yes | 0.210 | $19.43 | 2026-12-15T04:59:10.719512+00:00 |
 | Will FC Barcelona vs. Manchester City FC end in a dr | Yes | 0.220 | $20.42 | 2026-12-08T20:00:11.019199+00:00 |
+| Will Gukesh Dommaraju vs. Javokhir Sindarov end in a | No | 0.294 | $17.22 | 2026-12-15T14:00:10.373991+00:00 |
 
 ## Settled
 | market | result | P&L |
