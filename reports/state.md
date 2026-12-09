@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-08T23:15:44.589288+00:00
+# Poly underdog paper state — 2026-12-09T02:21:46.258637+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **11** ($182.23)  ·  settled **563** (129W / 434L)
+- open **12** ($200.50)  ·  settled **563** (129W / 434L)
 - realized P&L **$-129.41**  ·  ROI **-1.5%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-08T22:45:50.109034+00:00
+- last scan: 2026-12-09T01:47:01.996042+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -48,6 +48,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the Swiss National Bank make no change to the S | No | 0.187 | $14.91 | 2026-12-10T00:00:11.300769+00:00 |
 | Will FURIA Win the PGL Major Singapore 2026? | Yes | 0.210 | $19.43 | 2026-12-15T04:59:10.719512+00:00 |
 | Will Bitcoin dip to $42,000 December 7-13? | Yes | 0.250 | $19.43 | 2026-12-14T05:00:09.397966+00:00 |
+| Will Erling Haaland rank in Google’s Top 5 Most Sear | No | 0.270 | $18.27 | 2026-12-10T04:59:09.863507+00:00 |
 
 ## Settled
 | market | result | P&L |
