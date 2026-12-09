@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-09T08:37:04.253277+00:00
+# Poly underdog paper state — 2026-12-09T11:44:26.155601+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **14** ($227.58)  ·  settled **563** (129W / 434L)
-- realized P&L **$-129.41**  ·  ROI **-1.5%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-09T08:19:40.702596+00:00
+- open **14** ($224.80)  ·  settled **564** (129W / 435L)
+- realized P&L **$-147.68**  ·  ROI **-1.7%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-12-09T11:20:54.321453+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -48,13 +48,14 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the Swiss National Bank make no change to the S | No | 0.187 | $14.91 | 2026-12-10T00:00:11.300769+00:00 |
 | Will FURIA Win the PGL Major Singapore 2026? | Yes | 0.210 | $19.43 | 2026-12-15T04:59:10.719512+00:00 |
 | Will Bitcoin dip to $42,000 December 7-13? | Yes | 0.250 | $19.43 | 2026-12-14T05:00:09.397966+00:00 |
-| Will Erling Haaland rank in Google’s Top 5 Most Sear | No | 0.270 | $18.27 | 2026-12-10T04:59:09.863507+00:00 |
 | Will Ethereum dip to $1,200 December 7-13? | Yes | 0.171 | $13.54 | 2026-12-14T05:00:09.721949+00:00 |
 | Next Israeli government formed by December 11, 2026? | No | 0.170 | $13.54 | 2026-12-12T04:59:09.632115+00:00 |
+| Will the price of Bitcoin be above $50,000 on Decemb | Yes | 0.168 | $15.49 | 2026-12-09T17:00:09.614442+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will Erling Haaland rank in Google’s Top 5 Most Sear | LOST | -18.27 |
 | Will Gukesh Dommaraju vs. Javokhir Sindarov end in a | WON | +41.27 |
 | Will FC Barcelona vs. Manchester City FC end in a dr | LOST | -20.42 |
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -11.32 |
@@ -114,7 +115,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Spread: Chiefs (-3.5) | LOST | -16.58 |
 | Spread: Colts (-3.5) | LOST | -19.43 |
 | Will Kai Cenat finish his GTA marathon by November 1 | LOST | -14.59 |
-| Will the price of Bitcoin be above $76,000 on Novemb | WON | +44.00 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -138,5 +138,5 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 142 | 16% | +5% |
 | 0.20–0.25 | 131 | 25% | +11% |
-| 0.25–0.30 | 147 | 25% | -5% |
+| 0.25–0.30 | 148 | 25% | -6% |
 | 0.30–0.33 | 126 | 28% | -14% |
