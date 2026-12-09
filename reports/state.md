@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-09T05:29:08.703245+00:00
+# Poly underdog paper state — 2026-12-09T08:37:04.253277+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **13** ($214.04)  ·  settled **563** (129W / 434L)
+- open **14** ($227.58)  ·  settled **563** (129W / 434L)
 - realized P&L **$-129.41**  ·  ROI **-1.5%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-09T05:18:27.184091+00:00
+- last scan: 2026-12-09T08:19:40.702596+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -50,6 +50,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin dip to $42,000 December 7-13? | Yes | 0.250 | $19.43 | 2026-12-14T05:00:09.397966+00:00 |
 | Will Erling Haaland rank in Google’s Top 5 Most Sear | No | 0.270 | $18.27 | 2026-12-10T04:59:09.863507+00:00 |
 | Will Ethereum dip to $1,200 December 7-13? | Yes | 0.171 | $13.54 | 2026-12-14T05:00:09.721949+00:00 |
+| Next Israeli government formed by December 11, 2026? | No | 0.170 | $13.54 | 2026-12-12T04:59:09.632115+00:00 |
 
 ## Settled
 | market | result | P&L |
