@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-09T17:57:44.621161+00:00
+# Poly underdog paper state — 2026-12-09T21:05:47.493348+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **13** ($213.87)  ·  settled **565** (129W / 436L)
-- realized P&L **$-158.61**  ·  ROI **-1.8%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-09T17:23:32.312242+00:00
+- open **12** ($198.38)  ·  settled **566** (130W / 436L)
+- realized P&L **$-81.90**  ·  ROI **-0.9%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-12-09T20:54:58.370674+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -49,11 +49,11 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin dip to $42,000 December 7-13? | Yes | 0.250 | $19.43 | 2026-12-14T05:00:09.397966+00:00 |
 | Will Ethereum dip to $1,200 December 7-13? | Yes | 0.171 | $13.54 | 2026-12-14T05:00:09.721949+00:00 |
 | Next Israeli government formed by December 11, 2026? | No | 0.170 | $13.54 | 2026-12-12T04:59:09.632115+00:00 |
-| Will the price of Bitcoin be above $50,000 on Decemb | Yes | 0.168 | $15.49 | 2026-12-09T17:00:09.614442+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will the price of Bitcoin be above $50,000 on Decemb | WON | +76.71 |
 | Will Erling Haaland rank in Google’s Top 5 Most Sear | LOST | -18.27 |
 | Will Gukesh Dommaraju vs. Javokhir Sindarov end in a | WON | +41.27 |
 | Will FC Barcelona vs. Manchester City FC end in a dr | LOST | -20.42 |
@@ -113,7 +113,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Max Verstappen win the 2026 F1 Brazilian Grand  | LOST | -17.20 |
 | Spread: Bears (-14.5) | LOST | -21.08 |
 | Spread: Chiefs (-3.5) | LOST | -16.58 |
-| Spread: Colts (-3.5) | LOST | -19.43 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -135,7 +134,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | bucket | n | win% | ROI |
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
-| 0.15–0.20 | 143 | 16% | +4% |
+| 0.15–0.20 | 144 | 17% | +9% |
 | 0.20–0.25 | 131 | 25% | +11% |
 | 0.25–0.30 | 148 | 25% | -6% |
 | 0.30–0.33 | 126 | 28% | -14% |
