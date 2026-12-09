@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-09T14:51:24.486553+00:00
+# Poly underdog paper state — 2026-12-09T17:57:44.621161+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **14** ($224.80)  ·  settled **564** (129W / 435L)
-- realized P&L **$-147.68**  ·  ROI **-1.7%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-09T14:22:13.690667+00:00
+- open **13** ($213.87)  ·  settled **565** (129W / 436L)
+- realized P&L **$-158.61**  ·  ROI **-1.8%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-12-09T17:23:32.312242+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -40,7 +40,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Elif Eralp be the next Governing Mayor of Berli | No | 0.304 | $16.52 | 2026-09-20T23:59:07.655567+00:00 |
 | US x Iran Effective Ceasefire by November 30? | No | 0.230 | $20.93 | 2026-11-30T20:29:09.466800+00:00 |
 | US x Iran effective ceasefire continues through Dece | No | 0.330 | $14.66 | 2026-12-07T20:29:11.112606+00:00 |
-| Will the Bank of Canada increase the target for the  | No | 0.160 | $10.93 | 2026-12-09T00:00:11.039333+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-09T20:00:10.562141+00:00 |
 | Government shutdown by December 12? | Yes | 0.229 | $20.42 | 2026-12-13T04:59:09.402563+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-10T20:00:09.327162+00:00 |
@@ -71,6 +70,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $52,000 on Decemb | LOST | -16.64 |
 | Will Ethereum dip to $1,400 November 30-December 6? | WON | +46.73 |
 | Exact Score: Any Other Score? | LOST | -10.93 |
+| Will the Bank of Canada increase the target for the  | LOST | -10.93 |
 | Will the price of Bitcoin be above $54,000 on Decemb | LOST | -16.68 |
 | Will Bitcoin dip to $50,000 November 30-December 6? | LOST | -14.20 |
 | Will Bitcoin dip to $52,000 on December 3? | LOST | -16.56 |
@@ -114,7 +114,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Spread: Bears (-14.5) | LOST | -21.08 |
 | Spread: Chiefs (-3.5) | LOST | -16.58 |
 | Spread: Colts (-3.5) | LOST | -19.43 |
-| Will Kai Cenat finish his GTA marathon by November 1 | LOST | -14.59 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -136,7 +135,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | bucket | n | win% | ROI |
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
-| 0.15–0.20 | 142 | 16% | +5% |
+| 0.15–0.20 | 143 | 16% | +4% |
 | 0.20–0.25 | 131 | 25% | +11% |
 | 0.25–0.30 | 148 | 25% | -6% |
 | 0.30–0.33 | 126 | 28% | -14% |
