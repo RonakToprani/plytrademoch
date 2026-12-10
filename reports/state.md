@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-10T09:37:24.643467+00:00
+# Poly underdog paper state — 2026-12-10T12:45:51.597752+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **12** ($200.72)  ·  settled **567** (130W / 437L)
-- realized P&L **$-95.44**  ·  ROI **-1.1%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-10T09:30:09.067489+00:00
+- open **11** ($185.81)  ·  settled **568** (130W / 438L)
+- realized P&L **$-110.35**  ·  ROI **-1.3%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-12-10T12:31:19.941759+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -43,7 +43,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Government shutdown by December 12? | Yes | 0.229 | $20.42 | 2026-12-13T04:59:09.402563+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-10T20:00:09.327162+00:00 |
 | Netanyahu out by December 13, 2026? | No | 0.270 | $17.92 | 2026-12-14T04:59:11.622993+00:00 |
-| Will the Swiss National Bank make no change to the S | No | 0.187 | $14.91 | 2026-12-10T00:00:11.300769+00:00 |
 | Will FURIA Win the PGL Major Singapore 2026? | Yes | 0.210 | $19.43 | 2026-12-15T04:59:10.719512+00:00 |
 | Will Bitcoin dip to $42,000 December 7-13? | Yes | 0.250 | $19.43 | 2026-12-14T05:00:09.397966+00:00 |
 | Will Ethereum dip to $1,200 December 7-13? | Yes | 0.171 | $13.54 | 2026-12-14T05:00:09.721949+00:00 |
@@ -57,6 +56,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Erling Haaland rank in Google’s Top 5 Most Sear | LOST | -18.27 |
 | Will Gukesh Dommaraju vs. Javokhir Sindarov end in a | WON | +41.27 |
 | Will FC Barcelona vs. Manchester City FC end in a dr | LOST | -20.42 |
+| Will the Swiss National Bank make no change to the S | LOST | -14.91 |
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -11.32 |
 | Will Bitcoin reach $48,000 on December 6? | LOST | -16.68 |
 | Will Max Verstappen win the 2026 F1 Abu Dhabi Grand  | WON | +117.25 |
@@ -112,7 +112,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin reach $62,500 in November? | LOST | -20.42 |
 | Game Handicap: BLG (-2.5) vs T1 (+2.5) | LOST | -14.59 |
 | Will Max Verstappen win the 2026 F1 Brazilian Grand  | LOST | -17.20 |
-| Spread: Bears (-14.5) | LOST | -21.08 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -134,7 +133,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | bucket | n | win% | ROI |
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
-| 0.15–0.20 | 144 | 17% | +9% |
+| 0.15–0.20 | 145 | 17% | +8% |
 | 0.20–0.25 | 131 | 25% | +11% |
 | 0.25–0.30 | 148 | 25% | -6% |
 | 0.30–0.33 | 127 | 28% | -14% |
