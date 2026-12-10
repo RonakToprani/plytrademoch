@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-09T21:05:47.493348+00:00
+# Poly underdog paper state — 2026-12-10T00:16:02.355546+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **12** ($198.38)  ·  settled **566** (130W / 436L)
-- realized P&L **$-81.90**  ·  ROI **-0.9%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-09T20:54:58.370674+00:00
+- open **12** ($200.72)  ·  settled **567** (130W / 437L)
+- realized P&L **$-95.44**  ·  ROI **-1.1%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-12-09T23:56:11.007860+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -40,7 +40,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Elif Eralp be the next Governing Mayor of Berli | No | 0.304 | $16.52 | 2026-09-20T23:59:07.655567+00:00 |
 | US x Iran Effective Ceasefire by November 30? | No | 0.230 | $20.93 | 2026-11-30T20:29:09.466800+00:00 |
 | US x Iran effective ceasefire continues through Dece | No | 0.330 | $14.66 | 2026-12-07T20:29:11.112606+00:00 |
-| Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-09T20:00:10.562141+00:00 |
 | Government shutdown by December 12? | Yes | 0.229 | $20.42 | 2026-12-13T04:59:09.402563+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-10T20:00:09.327162+00:00 |
 | Netanyahu out by December 13, 2026? | No | 0.270 | $17.92 | 2026-12-14T04:59:11.622993+00:00 |
@@ -49,6 +48,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin dip to $42,000 December 7-13? | Yes | 0.250 | $19.43 | 2026-12-14T05:00:09.397966+00:00 |
 | Will Ethereum dip to $1,200 December 7-13? | Yes | 0.171 | $13.54 | 2026-12-14T05:00:09.721949+00:00 |
 | Next Israeli government formed by December 11, 2026? | No | 0.170 | $13.54 | 2026-12-12T04:59:09.632115+00:00 |
+| Will the price of Bitcoin be above $52,000 on Decemb | Yes | 0.180 | $15.88 | 2026-12-10T17:00:09.968508+00:00 |
 
 ## Settled
 | market | result | P&L |
@@ -60,6 +60,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -11.32 |
 | Will Bitcoin reach $48,000 on December 6? | LOST | -16.68 |
 | Will Max Verstappen win the 2026 F1 Abu Dhabi Grand  | WON | +117.25 |
+| Exact Score: Any Other Score? | LOST | -13.54 |
 | Will Bitcoin dip to $39,000 on December 5? | LOST | -20.67 |
 | Will Ethereum dip to $1,100 November 30-December 6? | LOST | -16.79 |
 | Will Bitcoin dip to $40,000 November 30-December 6? | LOST | -16.66 |
@@ -112,7 +113,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Game Handicap: BLG (-2.5) vs T1 (+2.5) | LOST | -14.59 |
 | Will Max Verstappen win the 2026 F1 Brazilian Grand  | LOST | -17.20 |
 | Spread: Bears (-14.5) | LOST | -21.08 |
-| Spread: Chiefs (-3.5) | LOST | -16.58 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -137,4 +137,4 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | 0.15–0.20 | 144 | 17% | +9% |
 | 0.20–0.25 | 131 | 25% | +11% |
 | 0.25–0.30 | 148 | 25% | -6% |
-| 0.30–0.33 | 126 | 28% | -14% |
+| 0.30–0.33 | 127 | 28% | -14% |
