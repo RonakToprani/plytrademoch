@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-11T13:48:18.541159+00:00
+# Poly underdog paper state — 2026-12-11T16:55:00.697336+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **12** ($216.27)  ·  settled **573** (130W / 443L)
-- realized P&L **$-185.89**  ·  ROI **-2.1%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-11T13:11:28.596721+00:00
+- open **11** ($198.60)  ·  settled **574** (130W / 444L)
+- realized P&L **$-203.56**  ·  ROI **-2.3%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-12-11T16:42:54.205859+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -46,13 +46,13 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | US x Iran effective ceasefire continues through Dece | No | 0.280 | $17.92 | 2026-12-15T20:29:11.002017+00:00 |
 | Will the price of Ethereum be above $1,500 on Decemb | Yes | 0.190 | $16.53 | 2026-12-11T17:00:11.313888+00:00 |
 | Will the price of Bitcoin be above $46,000 on Decemb | No | 0.269 | $19.43 | 2026-12-11T17:00:10.540330+00:00 |
-| Trump declassifies new UFO files by December 15? | No | 0.199 | $17.67 | 2026-12-16T04:59:10.804037+00:00 |
 | Map Handicap: FURIA (-1.5) vs Spirit (+1.5) | FURIA | 0.270 | $17.92 | 2026-12-11T18:00:11.565542+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $16.53 | 2026-12-12T20:30:10.639188+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Trump declassifies new UFO files by December 15? | LOST | -17.67 |
 | Will the price of Bitcoin be above $52,000 on Decemb | LOST | -15.88 |
 | Will the price of Bitcoin be above $50,000 on Decemb | WON | +76.71 |
 | Next Israeli government formed by December 11, 2026? | LOST | -13.54 |
@@ -112,7 +112,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Exact Score: Any Other Score? | LOST | -13.54 |
 | Exact Score: Any Other Score? | LOST | -10.93 |
 | Exact Score: Any Other Score? | LOST | -13.54 |
-| Exact Score: Any Other Score? | LOST | -14.59 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -134,7 +133,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | bucket | n | win% | ROI |
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
-| 0.15–0.20 | 147 | 16% | +6% |
+| 0.15–0.20 | 148 | 16% | +5% |
 | 0.20–0.25 | 131 | 25% | +11% |
 | 0.25–0.30 | 149 | 25% | -6% |
 | 0.30–0.33 | 129 | 27% | -16% |
