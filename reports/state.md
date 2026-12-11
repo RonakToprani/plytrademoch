@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-10T22:11:48.274522+00:00
+# Poly underdog paper state — 2026-12-11T01:16:18.789931+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,33 +30,34 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **10** ($169.93)  ·  settled **569** (130W / 439L)
-- realized P&L **$-126.23**  ·  ROI **-1.4%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-10T21:34:52.518716+00:00
+- open **8** ($144.72)  ·  settled **573** (130W / 443L)
+- realized P&L **$-185.89**  ·  ROI **-2.1%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
+- last scan: 2026-12-11T01:06:24.903864+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
 |---|---|---|---|---|
 | Will Elif Eralp be the next Governing Mayor of Berli | No | 0.304 | $16.52 | 2026-09-20T23:59:07.655567+00:00 |
 | US x Iran Effective Ceasefire by November 30? | No | 0.230 | $20.93 | 2026-11-30T20:29:09.466800+00:00 |
-| US x Iran effective ceasefire continues through Dece | No | 0.330 | $14.66 | 2026-12-07T20:29:11.112606+00:00 |
 | Government shutdown by December 12? | Yes | 0.229 | $20.42 | 2026-12-13T04:59:09.402563+00:00 |
-| Exact Score: Any Other Score? | Yes | 0.320 | $13.54 | 2026-12-10T20:00:09.327162+00:00 |
-| Netanyahu out by December 13, 2026? | No | 0.270 | $17.92 | 2026-12-14T04:59:11.622993+00:00 |
 | Will FURIA Win the PGL Major Singapore 2026? | Yes | 0.210 | $19.43 | 2026-12-15T04:59:10.719512+00:00 |
 | Will Bitcoin dip to $42,000 December 7-13? | Yes | 0.250 | $19.43 | 2026-12-14T05:00:09.397966+00:00 |
 | Will Ethereum dip to $1,200 December 7-13? | Yes | 0.171 | $13.54 | 2026-12-14T05:00:09.721949+00:00 |
-| Next Israeli government formed by December 11, 2026? | No | 0.170 | $13.54 | 2026-12-12T04:59:09.632115+00:00 |
+| US x Iran effective ceasefire continues through Dece | No | 0.280 | $17.92 | 2026-12-15T20:29:11.002017+00:00 |
+| Will the price of Ethereum be above $1,500 on Decemb | Yes | 0.190 | $16.53 | 2026-12-11T17:00:11.313888+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
 | Will the price of Bitcoin be above $52,000 on Decemb | LOST | -15.88 |
 | Will the price of Bitcoin be above $50,000 on Decemb | WON | +76.71 |
+| Next Israeli government formed by December 11, 2026? | LOST | -13.54 |
 | Will Erling Haaland rank in Google’s Top 5 Most Sear | LOST | -18.27 |
 | Will Gukesh Dommaraju vs. Javokhir Sindarov end in a | WON | +41.27 |
 | Will FC Barcelona vs. Manchester City FC end in a dr | LOST | -20.42 |
 | Will the Swiss National Bank make no change to the S | LOST | -14.91 |
+| Netanyahu out by December 13, 2026? | LOST | -17.92 |
+| Exact Score: Any Other Score? | LOST | -13.54 |
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -11.32 |
 | Will Bitcoin reach $48,000 on December 6? | LOST | -16.68 |
 | Will Max Verstappen win the 2026 F1 Abu Dhabi Grand  | WON | +117.25 |
@@ -80,6 +81,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin dip to $52,000 November 30-December 6? | WON | +45.54 |
 | Will the price of Bitcoin be above $54,000 on Decemb | WON | +75.92 |
 | Will the price of Bitcoin be above $56,000 on Decemb | WON | +64.68 |
+| US x Iran effective ceasefire continues through Dece | LOST | -14.66 |
 | Exact Score: Any Other Score? | LOST | -13.54 |
 | Exact Score: Any Other Score? | LOST | -14.78 |
 | Exact Score: Any Other Score? | LOST | -13.54 |
@@ -107,10 +109,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Exact Score: Any Other Score? | LOST | -10.93 |
 | Exact Score: Any Other Score? | LOST | -13.54 |
 | Exact Score: Any Other Score? | LOST | -14.59 |
-| Exact Score: Any Other Score? | LOST | -13.15 |
-| Will it be confirmed that a software or configuratio | LOST | -19.34 |
-| Will Bitcoin reach $62,500 in November? | LOST | -20.42 |
-| Game Handicap: BLG (-2.5) vs T1 (+2.5) | LOST | -14.59 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -132,7 +130,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | bucket | n | win% | ROI |
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
-| 0.15–0.20 | 146 | 16% | +7% |
+| 0.15–0.20 | 147 | 16% | +6% |
 | 0.20–0.25 | 131 | 25% | +11% |
-| 0.25–0.30 | 148 | 25% | -6% |
-| 0.30–0.33 | 127 | 28% | -14% |
+| 0.25–0.30 | 149 | 25% | -6% |
+| 0.30–0.33 | 129 | 27% | -16% |
