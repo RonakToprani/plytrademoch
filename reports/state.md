@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-11T07:33:06.981540+00:00
+# Poly underdog paper state — 2026-12-11T10:39:28.690181+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **9** ($164.15)  ·  settled **573** (130W / 443L)
+- open **12** ($216.27)  ·  settled **573** (130W / 443L)
 - realized P&L **$-185.89**  ·  ROI **-2.1%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-11T07:08:56.454068+00:00
+- last scan: 2026-12-11T10:10:16.950936+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -46,6 +46,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | US x Iran effective ceasefire continues through Dece | No | 0.280 | $17.92 | 2026-12-15T20:29:11.002017+00:00 |
 | Will the price of Ethereum be above $1,500 on Decemb | Yes | 0.190 | $16.53 | 2026-12-11T17:00:11.313888+00:00 |
 | Will the price of Bitcoin be above $46,000 on Decemb | No | 0.269 | $19.43 | 2026-12-11T17:00:10.540330+00:00 |
+| Trump declassifies new UFO files by December 15? | No | 0.199 | $17.67 | 2026-12-16T04:59:10.804037+00:00 |
+| Map Handicap: FURIA (-1.5) vs Spirit (+1.5) | FURIA | 0.270 | $17.92 | 2026-12-11T18:00:11.565542+00:00 |
+| Exact Score: Any Other Score? | Yes | 0.320 | $16.53 | 2026-12-12T20:30:10.639188+00:00 |
 
 ## Settled
 | market | result | P&L |
