@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-11T23:07:21.125799+00:00
+# Poly underdog paper state — 2026-12-12T02:15:56.645381+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **10** ($174.39)  ·  settled **577** (130W / 447L)
-- realized P&L **$-257.44**  ·  ROI **-2.9%** (backtest exp ~+20.3%)  ·  win **23%** (exp ~29.6%)
-- last scan: 2026-12-11T22:45:30.460603+00:00
+- open **10** ($176.79)  ·  settled **578** (130W / 448L)
+- realized P&L **$-274.97**  ·  ROI **-3.1%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-12T01:46:39.023766+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -45,12 +45,13 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Ethereum dip to $1,200 December 7-13? | Yes | 0.171 | $13.54 | 2026-12-14T05:00:09.721949+00:00 |
 | US x Iran effective ceasefire continues through Dece | No | 0.280 | $17.92 | 2026-12-15T20:29:11.002017+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.320 | $16.53 | 2026-12-12T20:30:10.639188+00:00 |
-| Will GPT Astra 6.3+ be released on December 11, 2026 | No | 0.199 | $17.53 | 2026-12-12T04:59:11.096529+00:00 |
 | Will Russia and Ukraine hold any diplomatic meeting  | No | 0.305 | $12.14 | 2026-12-16T04:59:11.158258+00:00 |
+| Will the price of Bitcoin be above $48,000 on Decemb | Yes | 0.220 | $19.93 | 2026-12-12T17:00:09.753812+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will GPT Astra 6.3+ be released on December 11, 2026 | LOST | -17.53 |
 | Map Handicap: FURIA (-1.5) vs Spirit (+1.5) | LOST | -17.92 |
 | Trump declassifies new UFO files by December 15? | LOST | -17.67 |
 | Will the price of Bitcoin be above $46,000 on Decemb | LOST | -19.43 |
@@ -110,7 +111,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Exact Score: Any Other Score? | LOST | -19.43 |
 | Exact Score: Any Other Score? | LOST | -20.93 |
 | Will Bitcoin dip to $58,000 November 23-29? | LOST | -15.89 |
-| Exact Score: Any Other Score? | LOST | -10.93 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -132,7 +132,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | bucket | n | win% | ROI |
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
-| 0.15–0.20 | 149 | 16% | +4% |
+| 0.15–0.20 | 150 | 16% | +3% |
 | 0.20–0.25 | 131 | 25% | +11% |
 | 0.25–0.30 | 151 | 25% | -8% |
 | 0.30–0.33 | 129 | 27% | -16% |
