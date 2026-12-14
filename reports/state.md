@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-14T04:27:14.488119+00:00
+# Poly underdog paper state — 2026-12-14T07:36:08.260804+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,17 +30,15 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **7** ($120.78)  ·  settled **585** (131W / 454L)
-- realized P&L **$-309.35**  ·  ROI **-3.4%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-14T04:07:23.786416+00:00
+- open **5** ($87.81)  ·  settled **587** (131W / 456L)
+- realized P&L **$-342.32**  ·  ROI **-3.8%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-14T07:08:38.788013+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
 |---|---|---|---|---|
 | Will Elif Eralp be the next Governing Mayor of Berli | No | 0.304 | $16.52 | 2026-09-20T23:59:07.655567+00:00 |
 | US x Iran Effective Ceasefire by November 30? | No | 0.230 | $20.93 | 2026-11-30T20:29:09.466800+00:00 |
-| Will Bitcoin dip to $42,000 December 7-13? | Yes | 0.250 | $19.43 | 2026-12-14T05:00:09.397966+00:00 |
-| Will Ethereum dip to $1,200 December 7-13? | Yes | 0.171 | $13.54 | 2026-12-14T05:00:09.721949+00:00 |
 | US x Iran effective ceasefire continues through Dece | No | 0.280 | $17.92 | 2026-12-15T20:29:11.002017+00:00 |
 | Will Russia and Ukraine hold any diplomatic meeting  | No | 0.305 | $12.14 | 2026-12-16T04:59:11.158258+00:00 |
 | Iran full airspace closure by December 15, 2026? | Yes | 0.272 | $20.30 | 2026-12-16T04:59:10.923992+00:00 |
@@ -61,7 +59,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $52,000 on Decemb | LOST | -15.88 |
 | Will the price of Bitcoin be above $50,000 on Decemb | WON | +76.71 |
 | Next Israeli government formed by December 11, 2026? | LOST | -13.54 |
+| Will Ethereum dip to $1,200 December 7-13? | LOST | -13.54 |
 | Will Erling Haaland rank in Google’s Top 5 Most Sear | LOST | -18.27 |
+| Will Bitcoin dip to $42,000 December 7-13? | LOST | -19.43 |
 | Will Gukesh Dommaraju vs. Javokhir Sindarov end in a | WON | +41.27 |
 | Will FC Barcelona vs. Manchester City FC end in a dr | LOST | -20.42 |
 | Will FURIA Win the PGL Major Singapore 2026? | WON | +73.09 |
@@ -106,8 +106,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will FK Zemun vs. FK Radnicki 1923 Kragujevac end in | LOST | -16.47 |
 | Will Ethereum dip to $1,500 in November? | LOST | -14.78 |
 | Will the price of Bitcoin be above $58,000 on Novemb | LOST | -11.06 |
-| Will Ethereum dip to $1,600 November 23-29? | LOST | -16.58 |
-| Exact Score: Any Other Score? | LOST | -13.54 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -129,7 +127,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | bucket | n | win% | ROI |
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
-| 0.15–0.20 | 151 | 16% | +3% |
+| 0.15–0.20 | 152 | 16% | +2% |
 | 0.20–0.25 | 135 | 25% | +11% |
-| 0.25–0.30 | 151 | 25% | -8% |
+| 0.25–0.30 | 152 | 24% | -8% |
 | 0.30–0.33 | 131 | 27% | -17% |
