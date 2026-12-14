@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-14T16:59:20.046811+00:00
+# Poly underdog paper state — 2026-12-14T20:07:49.757474+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **9** ($151.10)  ·  settled **587** (131W / 456L)
-- realized P&L **$-342.32**  ·  ROI **-3.8%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-14T16:42:50.049601+00:00
+- open **9** ($148.39)  ·  settled **588** (131W / 457L)
+- realized P&L **$-362.25**  ·  ROI **-4.0%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-14T19:44:02.852458+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -43,13 +43,14 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Russia and Ukraine hold any diplomatic meeting  | No | 0.305 | $12.14 | 2026-12-16T04:59:11.158258+00:00 |
 | Iran full airspace closure by December 15, 2026? | Yes | 0.272 | $20.30 | 2026-12-16T04:59:10.923992+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.280 | $14.59 | 2026-12-14T20:15:11.220855+00:00 |
-| Will the price of Bitcoin be above $46,000 on Decemb | No | 0.236 | $19.93 | 2026-12-14T17:00:10.580173+00:00 |
 | Will "Avengers: Doomsday" Opening Weekend Box Office | Yes | 0.171 | $13.54 | 2026-12-20T12:00:10.827378+00:00 |
 | Will the Central Bank of Chile make no change to the | No | 0.180 | $15.23 | 2026-12-15T00:00:11.538117+00:00 |
+| Russia x Ukraine major prisoner exchange by December | Yes | 0.311 | $17.22 | 2026-12-16T04:59:10.194182+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will the price of Bitcoin be above $46,000 on Decemb | LOST | -19.93 |
 | Will the price of Bitcoin be above $48,000 on Decemb | LOST | -16.63 |
 | Will Bitcoin dip to $47,000 on December 12? | LOST | -20.42 |
 | Will the price of Ethereum be above $1,500 on Decemb | LOST | -13.54 |
@@ -109,7 +110,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Exact Score: Any Other Score? | LOST | -13.54 |
 | Will FK Zemun vs. FK Radnicki 1923 Kragujevac end in | LOST | -16.47 |
 | Will Ethereum dip to $1,500 in November? | LOST | -14.78 |
-| Will the price of Bitcoin be above $58,000 on Novemb | LOST | -11.06 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -132,6 +132,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 152 | 16% | +2% |
-| 0.20–0.25 | 135 | 25% | +11% |
+| 0.20–0.25 | 136 | 25% | +10% |
 | 0.25–0.30 | 152 | 24% | -8% |
 | 0.30–0.33 | 131 | 27% | -17% |
