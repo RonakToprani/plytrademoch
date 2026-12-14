@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-14T10:43:24.747768+00:00
+# Poly underdog paper state — 2026-12-14T13:51:07.383174+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **7** ($122.33)  ·  settled **587** (131W / 456L)
+- open **8** ($135.87)  ·  settled **587** (131W / 456L)
 - realized P&L **$-342.32**  ·  ROI **-3.8%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-14T10:09:58.582754+00:00
+- last scan: 2026-12-14T13:41:31.300006+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -44,6 +44,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Iran full airspace closure by December 15, 2026? | Yes | 0.272 | $20.30 | 2026-12-16T04:59:10.923992+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.280 | $14.59 | 2026-12-14T20:15:11.220855+00:00 |
 | Will the price of Bitcoin be above $46,000 on Decemb | No | 0.236 | $19.93 | 2026-12-14T17:00:10.580173+00:00 |
+| Will "Avengers: Doomsday" Opening Weekend Box Office | Yes | 0.171 | $13.54 | 2026-12-20T12:00:10.827378+00:00 |
 
 ## Settled
 | market | result | P&L |
