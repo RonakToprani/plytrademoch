@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-15T02:24:11.020589+00:00
+# Poly underdog paper state — 2026-12-15T05:33:11.483881+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **10** ($164.74)  ·  settled **589** (131W / 458L)
+- open **11** ($176.97)  ·  settled **589** (131W / 458L)
 - realized P&L **$-376.84**  ·  ROI **-4.2%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-15T01:46:34.340940+00:00
+- last scan: 2026-12-15T05:18:01.345813+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -47,6 +47,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Russia x Ukraine major prisoner exchange by December | Yes | 0.311 | $17.22 | 2026-12-16T04:59:10.194182+00:00 |
 | Next Claude Opus (5.6+) released by December 15, 202 | Yes | 0.150 | $10.93 | 2026-12-16T04:59:11.395193+00:00 |
 | Will the price of Bitcoin be above $44,000 on Decemb | No | 0.239 | $20.01 | 2026-12-15T17:00:09.743081+00:00 |
+| Will Bitcoin dip to $38,000 December 14-20? | Yes | 0.165 | $12.23 | 2026-12-21T05:00:10.430996+00:00 |
 
 ## Settled
 | market | result | P&L |
