@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-15T11:49:54.805689+00:00
+# Poly underdog paper state — 2026-12-15T14:58:35.290605+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **13** ($216.53)  ·  settled **589** (131W / 458L)
-- realized P&L **$-376.84**  ·  ROI **-4.2%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-15T11:20:27.420601+00:00
+- open **13** ($220.28)  ·  settled **590** (131W / 459L)
+- realized P&L **$-388.98**  ·  ROI **-4.3%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-15T14:21:46.841622+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -40,7 +40,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Elif Eralp be the next Governing Mayor of Berli | No | 0.304 | $16.52 | 2026-09-20T23:59:07.655567+00:00 |
 | US x Iran Effective Ceasefire by November 30? | No | 0.230 | $20.93 | 2026-11-30T20:29:09.466800+00:00 |
 | US x Iran effective ceasefire continues through Dece | No | 0.280 | $17.92 | 2026-12-15T20:29:11.002017+00:00 |
-| Will Russia and Ukraine hold any diplomatic meeting  | No | 0.305 | $12.14 | 2026-12-16T04:59:11.158258+00:00 |
 | Iran full airspace closure by December 15, 2026? | Yes | 0.272 | $20.30 | 2026-12-16T04:59:10.923992+00:00 |
 | Will "Avengers: Doomsday" Opening Weekend Box Office | Yes | 0.171 | $13.54 | 2026-12-20T12:00:10.827378+00:00 |
 | Will the Central Bank of Chile make no change to the | No | 0.180 | $15.23 | 2026-12-15T00:00:11.538117+00:00 |
@@ -50,6 +49,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin dip to $38,000 December 14-20? | Yes | 0.165 | $12.23 | 2026-12-21T05:00:10.430996+00:00 |
 | Will "Avengers: Doomsday" Opening Weekend Box Office | No | 0.210 | $19.39 | 2026-12-20T12:00:10.032510+00:00 |
 | Will the price of Bitcoin be above $42,000 on Decemb | No | 0.214 | $20.17 | 2026-12-16T17:00:10.964165+00:00 |
+| Will Northampton Town FC vs. Exeter City FC end in a | Yes | 0.320 | $15.89 | 2026-12-19T12:30:11.266193+00:00 |
 
 ## Settled
 | market | result | P&L |
@@ -60,6 +60,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin dip to $47,000 on December 12? | LOST | -20.42 |
 | Will the price of Ethereum be above $1,500 on Decemb | LOST | -13.54 |
 | Will the price of Bitcoin be above $48,000 on Decemb | LOST | -19.93 |
+| Will Russia and Ukraine hold any diplomatic meeting  | LOST | -12.14 |
 | Will GPT Astra 6.3+ be released on December 11, 2026 | LOST | -17.53 |
 | Exact Score: Any Other Score? | LOST | -16.53 |
 | Map Handicap: FURIA (-1.5) vs Spirit (+1.5) | LOST | -17.92 |
@@ -113,7 +114,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Exact Score: Any Other Score? | LOST | -13.54 |
 | Will Bitcoin dip to $58,000 on November 29? | LOST | -20.26 |
 | Exact Score: Any Other Score? | LOST | -13.54 |
-| Will FK Zemun vs. FK Radnicki 1923 Kragujevac end in | LOST | -16.47 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -138,4 +138,4 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | 0.15–0.20 | 152 | 16% | +2% |
 | 0.20–0.25 | 136 | 25% | +10% |
 | 0.25–0.30 | 153 | 24% | -9% |
-| 0.30–0.33 | 131 | 27% | -17% |
+| 0.30–0.33 | 132 | 27% | -17% |
