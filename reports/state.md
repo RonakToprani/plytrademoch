@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-15T05:33:11.483881+00:00
+# Poly underdog paper state — 2026-12-15T08:41:32.447472+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **11** ($176.97)  ·  settled **589** (131W / 458L)
+- open **13** ($216.53)  ·  settled **589** (131W / 458L)
 - realized P&L **$-376.84**  ·  ROI **-4.2%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-15T05:18:01.345813+00:00
+- last scan: 2026-12-15T08:19:16.370177+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -48,6 +48,8 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Next Claude Opus (5.6+) released by December 15, 202 | Yes | 0.150 | $10.93 | 2026-12-16T04:59:11.395193+00:00 |
 | Will the price of Bitcoin be above $44,000 on Decemb | No | 0.239 | $20.01 | 2026-12-15T17:00:09.743081+00:00 |
 | Will Bitcoin dip to $38,000 December 14-20? | Yes | 0.165 | $12.23 | 2026-12-21T05:00:10.430996+00:00 |
+| Will "Avengers: Doomsday" Opening Weekend Box Office | No | 0.210 | $19.39 | 2026-12-20T12:00:10.032510+00:00 |
+| Will the price of Bitcoin be above $42,000 on Decemb | No | 0.214 | $20.17 | 2026-12-16T17:00:10.964165+00:00 |
 
 ## Settled
 | market | result | P&L |
