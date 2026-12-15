@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-15T18:07:04.832659+00:00
+# Poly underdog paper state — 2026-12-15T21:15:10.247146+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **13** ($209.21)  ·  settled **592** (132W / 460L)
+- open **14** ($225.79)  ·  settled **592** (132W / 460L)
 - realized P&L **$-370.80**  ·  ROI **-4.1%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-15T17:53:23.877798+00:00
+- last scan: 2026-12-15T20:54:38.903307+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -50,6 +50,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Northampton Town FC vs. Exeter City FC end in a | Yes | 0.320 | $15.89 | 2026-12-19T12:30:11.266193+00:00 |
 | Will the price of Bitcoin be above $42,000 on Decemb | No | 0.150 | $10.93 | 2026-12-17T17:00:11.606247+00:00 |
 | Will Bitcoin dip to $43,000 on December 15? | Yes | 0.160 | $15.23 | 2026-12-16T05:00:11.217648+00:00 |
+| U.S. anti-cartel operation outside of the U.S. by De | No | 0.310 | $16.58 | 2026-12-16T04:59:10.119371+00:00 |
 
 ## Settled
 | market | result | P&L |
