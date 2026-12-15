@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-15T14:58:35.290605+00:00
+# Poly underdog paper state — 2026-12-15T18:07:04.832659+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **13** ($220.28)  ·  settled **590** (131W / 459L)
-- realized P&L **$-388.98**  ·  ROI **-4.3%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-15T14:21:46.841622+00:00
+- open **13** ($209.21)  ·  settled **592** (132W / 460L)
+- realized P&L **$-370.80**  ·  ROI **-4.1%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-15T17:53:23.877798+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -43,17 +43,19 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Iran full airspace closure by December 15, 2026? | Yes | 0.272 | $20.30 | 2026-12-16T04:59:10.923992+00:00 |
 | Will "Avengers: Doomsday" Opening Weekend Box Office | Yes | 0.171 | $13.54 | 2026-12-20T12:00:10.827378+00:00 |
 | Will the Central Bank of Chile make no change to the | No | 0.180 | $15.23 | 2026-12-15T00:00:11.538117+00:00 |
-| Russia x Ukraine major prisoner exchange by December | Yes | 0.311 | $17.22 | 2026-12-16T04:59:10.194182+00:00 |
 | Next Claude Opus (5.6+) released by December 15, 202 | Yes | 0.150 | $10.93 | 2026-12-16T04:59:11.395193+00:00 |
-| Will the price of Bitcoin be above $44,000 on Decemb | No | 0.239 | $20.01 | 2026-12-15T17:00:09.743081+00:00 |
 | Will Bitcoin dip to $38,000 December 14-20? | Yes | 0.165 | $12.23 | 2026-12-21T05:00:10.430996+00:00 |
 | Will "Avengers: Doomsday" Opening Weekend Box Office | No | 0.210 | $19.39 | 2026-12-20T12:00:10.032510+00:00 |
 | Will the price of Bitcoin be above $42,000 on Decemb | No | 0.214 | $20.17 | 2026-12-16T17:00:10.964165+00:00 |
 | Will Northampton Town FC vs. Exeter City FC end in a | Yes | 0.320 | $15.89 | 2026-12-19T12:30:11.266193+00:00 |
+| Will the price of Bitcoin be above $42,000 on Decemb | No | 0.150 | $10.93 | 2026-12-17T17:00:11.606247+00:00 |
+| Will Bitcoin dip to $43,000 on December 15? | Yes | 0.160 | $15.23 | 2026-12-16T05:00:11.217648+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will the price of Bitcoin be above $44,000 on Decemb | LOST | -20.01 |
+| Russia x Ukraine major prisoner exchange by December | WON | +38.19 |
 | Will the price of Bitcoin be above $46,000 on Decemb | LOST | -19.93 |
 | Exact Score: Any Other Score? | LOST | -14.59 |
 | Will the price of Bitcoin be above $48,000 on Decemb | LOST | -16.63 |
@@ -112,8 +114,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $58,000 on Decemb | LOST | -16.68 |
 | Next Israeli government formed by December 6, 2026? | LOST | -20.93 |
 | Exact Score: Any Other Score? | LOST | -13.54 |
-| Will Bitcoin dip to $58,000 on November 29? | LOST | -20.26 |
-| Exact Score: Any Other Score? | LOST | -13.54 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -136,6 +136,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 152 | 16% | +2% |
-| 0.20–0.25 | 136 | 25% | +10% |
+| 0.20–0.25 | 137 | 25% | +9% |
 | 0.25–0.30 | 153 | 24% | -9% |
-| 0.30–0.33 | 132 | 27% | -17% |
+| 0.30–0.33 | 133 | 27% | -15% |
