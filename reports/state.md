@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-16T03:32:39.922738+00:00
+# Poly underdog paper state — 2026-12-16T06:40:23.738507+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **12** ($189.63)  ·  settled **594** (133W / 461L)
-- realized P&L **$-322.35**  ·  ROI **-3.5%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-16T02:57:19.187803+00:00
+- open **11** ($174.40)  ·  settled **595** (133W / 462L)
+- realized P&L **$-337.58**  ·  ROI **-3.7%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-16T06:28:49.050435+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -47,12 +47,12 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $42,000 on Decemb | No | 0.214 | $20.17 | 2026-12-16T17:00:10.964165+00:00 |
 | Will Northampton Town FC vs. Exeter City FC end in a | Yes | 0.320 | $15.89 | 2026-12-19T12:30:11.266193+00:00 |
 | Will the price of Bitcoin be above $42,000 on Decemb | No | 0.150 | $10.93 | 2026-12-17T17:00:11.606247+00:00 |
-| Will Bitcoin dip to $43,000 on December 15? | Yes | 0.160 | $15.23 | 2026-12-16T05:00:11.217648+00:00 |
 | U.S. anti-cartel operation outside of the U.S. by De | No | 0.310 | $16.58 | 2026-12-16T04:59:10.119371+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will Bitcoin dip to $43,000 on December 15? | LOST | -15.23 |
 | Will the price of Bitcoin be above $44,000 on Decemb | LOST | -20.01 |
 | Russia x Ukraine major prisoner exchange by December | WON | +38.19 |
 | Will the Central Bank of Chile make no change to the | WON | +69.38 |
@@ -112,7 +112,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin dip to $56,000 November 30-December 6? | WON | +76.82 |
 | Will Trump speak to Volodymyr Zelenskyy by November  | LOST | -12.88 |
 | Will the price of Bitcoin be above $58,000 on Decemb | LOST | -16.68 |
-| Next Israeli government formed by December 6, 2026? | LOST | -20.93 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -134,7 +133,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | bucket | n | win% | ROI |
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
-| 0.15–0.20 | 153 | 16% | +5% |
+| 0.15–0.20 | 154 | 16% | +4% |
 | 0.20–0.25 | 138 | 25% | +8% |
 | 0.25–0.30 | 153 | 24% | -9% |
 | 0.30–0.33 | 133 | 27% | -15% |
