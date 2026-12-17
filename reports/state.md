@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-16T22:16:28.461789+00:00
+# Poly underdog paper state — 2026-12-17T01:24:44.117485+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **10** ($163.56)  ·  settled **597** (133W / 464L)
+- open **11** ($178.79)  ·  settled **597** (133W / 464L)
 - realized P&L **$-368.68**  ·  ROI **-4.0%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-16T22:05:10.317144+00:00
+- last scan: 2026-12-17T01:06:28.641973+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -47,6 +47,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $42,000 on Decemb | No | 0.150 | $10.93 | 2026-12-17T17:00:11.606247+00:00 |
 | U.S. anti-cartel operation outside of the U.S. by De | No | 0.310 | $16.58 | 2026-12-16T04:59:10.119371+00:00 |
 | Will Bitcoin dip to $42,000 on December 16? | Yes | 0.230 | $20.26 | 2026-12-17T05:00:09.650662+00:00 |
+| Will Loki die in Avengers: Doomsday? | No | 0.160 | $15.23 | 2026-12-19T04:59:11.201402+00:00 |
 
 ## Settled
 | market | result | P&L |
