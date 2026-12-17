@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-17T17:07:48.507455+00:00
+# Poly underdog paper state — 2026-12-17T20:15:52.005802+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **12** ($192.74)  ·  settled **599** (133W / 466L)
-- realized P&L **$-409.24**  ·  ROI **-4.4%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-17T16:43:15.492747+00:00
+- open **10** ($164.44)  ·  settled **602** (134W / 468L)
+- realized P&L **$-382.72**  ·  ROI **-4.1%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-17T19:44:36.457787+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -43,18 +43,19 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin dip to $38,000 December 14-20? | Yes | 0.165 | $12.23 | 2026-12-21T05:00:10.430996+00:00 |
 | Will "Avengers: Doomsday" Opening Weekend Box Office | No | 0.210 | $19.39 | 2026-12-20T12:00:10.032510+00:00 |
 | Will Northampton Town FC vs. Exeter City FC end in a | Yes | 0.320 | $15.89 | 2026-12-19T12:30:11.266193+00:00 |
-| Will the price of Bitcoin be above $42,000 on Decemb | No | 0.150 | $10.93 | 2026-12-17T17:00:11.606247+00:00 |
 | U.S. anti-cartel operation outside of the U.S. by De | No | 0.310 | $16.58 | 2026-12-16T04:59:10.119371+00:00 |
 | Will Loki die in Avengers: Doomsday? | No | 0.160 | $15.23 | 2026-12-19T04:59:11.201402+00:00 |
 | Will the price of Bitcoin be above $46,000 on Decemb | Yes | 0.310 | $16.47 | 2026-12-18T17:00:11.705944+00:00 |
-| Map Handicap: FNC (-1.5) vs magic (+1.5) | fnatic | 0.260 | $18.61 | 2026-12-17T20:00:11.528572+00:00 |
-| Will Ethereum reach $1,500 December 14-20? | Yes | 0.257 | $19.43 | 2026-12-21T05:00:11.010048+00:00 |
+| Will Bitcoin reach $47,000 on December 17? | Yes | 0.230 | $20.67 | 2026-12-18T05:00:11.051821+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will Ethereum reach $1,500 December 14-20? | WON | +56.06 |
+| Map Handicap: FNC (-1.5) vs magic (+1.5) | LOST | -18.61 |
 | Will Bitcoin dip to $42,000 on December 16? | LOST | -20.26 |
 | Will Bitcoin dip to $43,000 on December 15? | LOST | -15.23 |
+| Will the price of Bitcoin be above $42,000 on Decemb | LOST | -10.93 |
 | Will the price of Bitcoin be above $42,000 on Decemb | LOST | -20.17 |
 | Will the price of Bitcoin be above $44,000 on Decemb | LOST | -20.01 |
 | Next Claude Opus (5.6+) released by December 15, 202 | LOST | -10.93 |
@@ -110,9 +111,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin dip to $52,000 November 30-December 6? | WON | +45.54 |
 | Will the price of Bitcoin be above $54,000 on Decemb | WON | +75.92 |
 | Will the price of Bitcoin be above $56,000 on Decemb | WON | +64.68 |
-| US x Iran effective ceasefire continues through Dece | LOST | -14.66 |
-| Exact Score: Any Other Score? | LOST | -13.54 |
-| Exact Score: Any Other Score? | LOST | -14.78 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -134,7 +132,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | bucket | n | win% | ROI |
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
-| 0.15–0.20 | 155 | 16% | +4% |
+| 0.15–0.20 | 156 | 16% | +3% |
 | 0.20–0.25 | 140 | 24% | +6% |
-| 0.25–0.30 | 154 | 24% | -9% |
+| 0.25–0.30 | 156 | 24% | -8% |
 | 0.30–0.33 | 133 | 27% | -15% |
