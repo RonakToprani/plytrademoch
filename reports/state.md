@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-18T02:31:51.530576+00:00
+# Poly underdog paper state — 2026-12-18T05:41:06.460696+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **12** ($196.99)  ·  settled **602** (134W / 468L)
-- realized P&L **$-382.72**  ·  ROI **-4.1%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-18T02:17:20.535976+00:00
+- open **11** ($176.32)  ·  settled **603** (134W / 469L)
+- realized P&L **$-403.39**  ·  ROI **-4.3%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-18T05:18:33.142485+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -46,13 +46,13 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | U.S. anti-cartel operation outside of the U.S. by De | No | 0.310 | $16.58 | 2026-12-16T04:59:10.119371+00:00 |
 | Will Loki die in Avengers: Doomsday? | No | 0.160 | $15.23 | 2026-12-19T04:59:11.201402+00:00 |
 | Will the price of Bitcoin be above $46,000 on Decemb | Yes | 0.310 | $16.47 | 2026-12-18T17:00:11.705944+00:00 |
-| Will Bitcoin reach $47,000 on December 17? | Yes | 0.230 | $20.67 | 2026-12-18T05:00:11.051821+00:00 |
 | Will the price of Ethereum be above $1,400 on Decemb | No | 0.259 | $17.96 | 2026-12-18T17:00:09.817730+00:00 |
 | Will Ethereum dip to $1,300 December 14-20? | Yes | 0.170 | $14.59 | 2026-12-21T05:00:10.690540+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will Bitcoin reach $47,000 on December 17? | LOST | -20.67 |
 | Will Ethereum reach $1,500 December 14-20? | WON | +56.06 |
 | Map Handicap: FNC (-1.5) vs magic (+1.5) | LOST | -18.61 |
 | Will Bitcoin dip to $42,000 on December 16? | LOST | -20.26 |
@@ -112,7 +112,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $54,000 on Decemb | WON | +47.83 |
 | Will Bitcoin dip to $52,000 November 30-December 6? | WON | +45.54 |
 | Will the price of Bitcoin be above $54,000 on Decemb | WON | +75.92 |
-| Will the price of Bitcoin be above $56,000 on Decemb | WON | +64.68 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -135,6 +134,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 156 | 16% | +3% |
-| 0.20–0.25 | 140 | 24% | +6% |
+| 0.20–0.25 | 141 | 24% | +5% |
 | 0.25–0.30 | 156 | 24% | -8% |
 | 0.30–0.33 | 133 | 27% | -15% |
