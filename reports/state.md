@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-19T13:06:16.686657+00:00
+# Poly underdog paper state — 2026-12-19T16:13:57.840571+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **12** ($197.19)  ·  settled **607** (134W / 473L)
-- realized P&L **$-472.32**  ·  ROI **-5.0%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-19T12:31:48.651482+00:00
+- open **11** ($181.30)  ·  settled **608** (135W / 473L)
+- realized P&L **$-438.55**  ·  ROI **-4.7%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-19T16:03:10.235531+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -41,7 +41,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will "Avengers: Doomsday" Opening Weekend Box Office | Yes | 0.171 | $13.54 | 2026-12-20T12:00:10.827378+00:00 |
 | Will Bitcoin dip to $38,000 December 14-20? | Yes | 0.165 | $12.23 | 2026-12-21T05:00:10.430996+00:00 |
 | Will "Avengers: Doomsday" Opening Weekend Box Office | No | 0.210 | $19.39 | 2026-12-20T12:00:10.032510+00:00 |
-| Will Northampton Town FC vs. Exeter City FC end in a | Yes | 0.320 | $15.89 | 2026-12-19T12:30:11.266193+00:00 |
 | Will Loki die in Avengers: Doomsday? | No | 0.160 | $15.23 | 2026-12-19T04:59:11.201402+00:00 |
 | Will Ethereum dip to $1,300 December 14-20? | Yes | 0.170 | $14.59 | 2026-12-21T05:00:10.690540+00:00 |
 | Will the price of Bitcoin be above $46,000 on Decemb | Yes | 0.284 | $17.57 | 2026-12-19T17:00:11.928811+00:00 |
@@ -62,6 +61,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | U.S. anti-cartel operation outside of the U.S. by De | LOST | -16.58 |
 | Will Bitcoin dip to $43,000 on December 15? | LOST | -15.23 |
 | Will the price of Bitcoin be above $42,000 on Decemb | LOST | -10.93 |
+| Will Northampton Town FC vs. Exeter City FC end in a | WON | +33.77 |
 | Will the price of Bitcoin be above $42,000 on Decemb | LOST | -20.17 |
 | Will the price of Bitcoin be above $44,000 on Decemb | LOST | -20.01 |
 | Next Claude Opus (5.6+) released by December 15, 202 | LOST | -10.93 |
@@ -112,7 +112,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the Bank of Canada increase the target for the  | LOST | -10.93 |
 | Will the price of Bitcoin be above $54,000 on Decemb | LOST | -16.68 |
 | Will Bitcoin dip to $50,000 November 30-December 6? | LOST | -14.20 |
-| Will Bitcoin dip to $52,000 on December 3? | LOST | -16.56 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -137,4 +136,4 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | 0.15–0.20 | 156 | 16% | +3% |
 | 0.20–0.25 | 141 | 24% | +5% |
 | 0.25–0.30 | 158 | 24% | -9% |
-| 0.30–0.33 | 135 | 27% | -17% |
+| 0.30–0.33 | 136 | 27% | -15% |
