@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-21T05:46:43.239620+00:00
+# Poly underdog paper state — 2026-12-21T08:53:23.614782+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **9** ($141.15)  ·  settled **613** (136W / 477L)
+- open **10** ($153.38)  ·  settled **613** (136W / 477L)
 - realized P&L **$-470.85**  ·  ROI **-5.0%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-21T05:18:29.702387+00:00
+- last scan: 2026-12-21T08:19:45.935127+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -46,6 +46,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | US x Iran effective ceasefire continues through Dece | No | 0.223 | $19.93 | 2026-12-23T04:59:10.104805+00:00 |
 | Will the price of Bitcoin be above $48,000 on Decemb | Yes | 0.210 | $19.43 | 2026-12-21T17:00:10.634145+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.300 | $14.59 | 2026-12-21T18:45:09.880586+00:00 |
+| Exact Score: Any Other Score? | Yes | 0.310 | $12.23 | 2026-12-22T18:45:09.276765+00:00 |
 
 ## Settled
 | market | result | P&L |
