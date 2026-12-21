@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-21T18:18:10.328118+00:00
+# Poly underdog paper state — 2026-12-21T21:25:31.502028+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **7** ($107.13)  ·  settled **616** (136W / 480L)
+- open **9** ($139.97)  ·  settled **616** (136W / 480L)
 - realized P&L **$-517.10**  ·  ROI **-5.4%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-21T17:53:43.356340+00:00
+- last scan: 2026-12-21T20:55:03.472084+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -44,6 +44,8 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | US x Iran effective ceasefire continues through Dece | No | 0.223 | $19.93 | 2026-12-23T04:59:10.104805+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.300 | $14.59 | 2026-12-21T18:45:09.880586+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.310 | $12.23 | 2026-12-22T18:45:09.276765+00:00 |
+| Spread: Spurs (-15.5) | Spurs | 0.330 | $13.41 | 2026-12-22T01:00:11.031107+00:00 |
+| Next Claude Opus (5.6+) released by December 21, 202 | No | 0.209 | $19.43 | 2026-12-22T04:59:10.662437+00:00 |
 
 ## Settled
 | market | result | P&L |
