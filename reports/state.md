@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-21T21:25:31.502028+00:00
+# Poly underdog paper state — 2026-12-22T00:33:39.362744+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,30 +30,29 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **9** ($139.97)  ·  settled **616** (136W / 480L)
-- realized P&L **$-517.10**  ·  ROI **-5.4%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-21T20:55:03.472084+00:00
+- open **5** ($75.63)  ·  settled **620** (137W / 483L)
+- realized P&L **$-489.02**  ·  ROI **-5.1%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-21T23:56:20.957486+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
 |---|---|---|---|---|
 | Will Elif Eralp be the next Governing Mayor of Berli | No | 0.304 | $16.52 | 2026-09-20T23:59:07.655567+00:00 |
 | Will "Avengers: Doomsday" Opening Weekend Box Office | Yes | 0.171 | $13.54 | 2026-12-20T12:00:10.827378+00:00 |
-| Will "Avengers: Doomsday" Opening Weekend Box Office | No | 0.210 | $19.39 | 2026-12-20T12:00:10.032510+00:00 |
-| Exact Score: Any Other Score? | Yes | 0.309 | $10.93 | 2026-12-21T17:00:10.751594+00:00 |
 | US x Iran effective ceasefire continues through Dece | No | 0.223 | $19.93 | 2026-12-23T04:59:10.104805+00:00 |
-| Exact Score: Any Other Score? | Yes | 0.300 | $14.59 | 2026-12-21T18:45:09.880586+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.310 | $12.23 | 2026-12-22T18:45:09.276765+00:00 |
 | Spread: Spurs (-15.5) | Spurs | 0.330 | $13.41 | 2026-12-22T01:00:11.031107+00:00 |
-| Next Claude Opus (5.6+) released by December 21, 202 | No | 0.209 | $19.43 | 2026-12-22T04:59:10.662437+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Next Claude Opus (5.6+) released by December 21, 202 | LOST | -19.43 |
+| Exact Score: Any Other Score? | LOST | -14.59 |
 | Will the price of Bitcoin be above $48,000 on Decemb | LOST | -19.43 |
 | Will the price of Ethereum be above $1,500 on Decemb | LOST | -19.93 |
 | Will the price of Bitcoin be above $46,000 on Decemb | LOST | -20.42 |
 | Will the price of Ethereum be above $1,500 on Decemb | LOST | -20.95 |
+| Exact Score: Any Other Score? | LOST | -10.93 |
 | Will the price of Bitcoin be above $46,000 on Decemb | WON | +44.23 |
 | Will Ethereum dip to $1,300 December 14-20? | LOST | -14.59 |
 | Will the price of Ethereum be above $1,400 on Decemb | LOST | -17.96 |
@@ -68,6 +67,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $42,000 on Decemb | LOST | -10.93 |
 | Will Northampton Town FC vs. Exeter City FC end in a | WON | +33.77 |
 | Will the price of Bitcoin be above $42,000 on Decemb | LOST | -20.17 |
+| Will "Avengers: Doomsday" Opening Weekend Box Office | WON | +73.03 |
 | Will Bitcoin dip to $38,000 December 14-20? | LOST | -12.23 |
 | Will the price of Bitcoin be above $44,000 on Decemb | LOST | -20.01 |
 | Next Claude Opus (5.6+) released by December 15, 202 | LOST | -10.93 |
@@ -106,10 +106,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Government shutdown by December 12? | LOST | -20.42 |
 | Exact Score: Any Other Score? | LOST | -13.54 |
 | Will Bitcoin dip to $39,000 on December 5? | LOST | -20.67 |
-| Will Ethereum dip to $1,100 November 30-December 6? | LOST | -16.79 |
-| Will Bitcoin dip to $40,000 November 30-December 6? | LOST | -16.66 |
-| Will the price of Ethereum be above $1,500 on Decemb | LOST | -21.18 |
-| Will Bitcoin dip to $42,000 November 30-December 6? | WON | +72.85 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -132,6 +128,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 159 | 16% | +1% |
-| 0.20–0.25 | 144 | 24% | +3% |
+| 0.20–0.25 | 146 | 24% | +5% |
 | 0.25–0.30 | 160 | 24% | -8% |
-| 0.30–0.33 | 136 | 27% | -15% |
+| 0.30–0.33 | 138 | 27% | -16% |
