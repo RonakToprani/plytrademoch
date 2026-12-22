@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-22T03:40:49.714650+00:00
+# Poly underdog paper state — 2026-12-22T06:49:04.030835+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **5** ($75.63)  ·  settled **620** (137W / 483L)
-- realized P&L **$-489.02**  ·  ROI **-5.1%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-22T03:27:44.484403+00:00
+- open **4** ($62.22)  ·  settled **621** (137W / 484L)
+- realized P&L **$-502.43**  ·  ROI **-5.2%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-22T06:29:01.104304+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -41,12 +41,12 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will "Avengers: Doomsday" Opening Weekend Box Office | Yes | 0.171 | $13.54 | 2026-12-20T12:00:10.827378+00:00 |
 | US x Iran effective ceasefire continues through Dece | No | 0.223 | $19.93 | 2026-12-23T04:59:10.104805+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.310 | $12.23 | 2026-12-22T18:45:09.276765+00:00 |
-| Spread: Spurs (-15.5) | Spurs | 0.330 | $13.41 | 2026-12-22T01:00:11.031107+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
 | Next Claude Opus (5.6+) released by December 21, 202 | LOST | -19.43 |
+| Spread: Spurs (-15.5) | LOST | -13.41 |
 | Exact Score: Any Other Score? | LOST | -14.59 |
 | Will the price of Bitcoin be above $48,000 on Decemb | LOST | -19.43 |
 | Will the price of Ethereum be above $1,500 on Decemb | LOST | -19.93 |
@@ -105,7 +105,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Max Verstappen win the 2026 F1 Abu Dhabi Grand  | WON | +117.25 |
 | Government shutdown by December 12? | LOST | -20.42 |
 | Exact Score: Any Other Score? | LOST | -13.54 |
-| Will Bitcoin dip to $39,000 on December 5? | LOST | -20.67 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -130,4 +129,4 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | 0.15–0.20 | 159 | 16% | +1% |
 | 0.20–0.25 | 146 | 24% | +5% |
 | 0.25–0.30 | 160 | 24% | -8% |
-| 0.30–0.33 | 138 | 27% | -16% |
+| 0.30–0.33 | 139 | 27% | -17% |
