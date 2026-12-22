@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-22T16:16:58.124710+00:00
+# Poly underdog paper state — 2026-12-22T19:24:45.400264+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **5** ($82.48)  ·  settled **621** (137W / 484L)
-- realized P&L **$-502.43**  ·  ROI **-5.2%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-22T16:02:35.999630+00:00
+- open **5** ($79.79)  ·  settled **622** (137W / 485L)
+- realized P&L **$-522.69**  ·  ROI **-5.4%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-22T19:03:47.070252+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -41,11 +41,12 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will "Avengers: Doomsday" Opening Weekend Box Office | Yes | 0.171 | $13.54 | 2026-12-20T12:00:10.827378+00:00 |
 | US x Iran effective ceasefire continues through Dece | No | 0.223 | $19.93 | 2026-12-23T04:59:10.104805+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.310 | $12.23 | 2026-12-22T18:45:09.276765+00:00 |
-| Will the price of Bitcoin be above $46,000 on Decemb | Yes | 0.250 | $20.26 | 2026-12-22T17:00:09.612154+00:00 |
+| Will Spotify's top song on Christmas 2026 be 'All I  | Yes | 0.316 | $17.57 | 2026-12-26T04:59:10.119180+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will the price of Bitcoin be above $46,000 on Decemb | LOST | -20.26 |
 | Next Claude Opus (5.6+) released by December 21, 202 | LOST | -19.43 |
 | Spread: Spurs (-15.5) | LOST | -13.41 |
 | Exact Score: Any Other Score? | LOST | -14.59 |
@@ -105,7 +106,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin reach $48,000 on December 6? | LOST | -16.68 |
 | Will Max Verstappen win the 2026 F1 Abu Dhabi Grand  | WON | +117.25 |
 | Government shutdown by December 12? | LOST | -20.42 |
-| Exact Score: Any Other Score? | LOST | -13.54 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -129,5 +129,5 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 159 | 16% | +1% |
 | 0.20–0.25 | 146 | 24% | +5% |
-| 0.25–0.30 | 160 | 24% | -8% |
+| 0.25–0.30 | 161 | 24% | -9% |
 | 0.30–0.33 | 139 | 27% | -17% |
