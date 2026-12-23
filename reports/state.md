@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-23T17:22:26.165957+00:00
+# Poly underdog paper state — 2026-12-23T20:30:18.191314+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **6** ($97.83)  ·  settled **625** (137W / 488L)
-- realized P&L **$-562.66**  ·  ROI **-5.8%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-23T17:12:47.526405+00:00
+- open **5** ($83.18)  ·  settled **626** (137W / 489L)
+- realized P&L **$-577.31**  ·  ROI **-6.0%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-23T20:14:02.074463+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -42,11 +42,11 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Spotify's top song on Christmas 2026 be 'All I  | Yes | 0.316 | $17.57 | 2026-12-26T04:59:10.119180+00:00 |
 | Will Bitcoin reach $52,000 December 21-27? | Yes | 0.301 | $16.93 | 2026-12-28T05:00:10.764207+00:00 |
 | Will Russia capture all of Chasiv Yar by December 31 | Yes | 0.189 | $12.23 | 2027-01-01T04:59:10.476890+00:00 |
-| Will the price of Bitcoin be above $46,000 on Decemb | No | 0.172 | $14.65 | 2026-12-23T17:00:10.919171+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will the price of Bitcoin be above $46,000 on Decemb | LOST | -14.65 |
 | Will Bitcoin reach $50,000 on December 22? | LOST | -14.20 |
 | Will the price of Bitcoin be above $46,000 on Decemb | LOST | -20.26 |
 | Next Claude Opus (5.6+) released by December 21, 202 | LOST | -19.43 |
@@ -106,7 +106,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the Swiss National Bank make no change to the S | LOST | -14.91 |
 | Netanyahu out by December 13, 2026? | LOST | -17.92 |
 | Exact Score: Any Other Score? | LOST | -13.54 |
-| Will the price of Bitcoin be above $50,000 on Decemb | LOST | -11.32 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -128,7 +127,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | bucket | n | win% | ROI |
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
-| 0.15–0.20 | 160 | 16% | +1% |
+| 0.15–0.20 | 161 | 16% | -0% |
 | 0.20–0.25 | 147 | 24% | +4% |
 | 0.25–0.30 | 161 | 24% | -9% |
 | 0.30–0.33 | 140 | 26% | -17% |
