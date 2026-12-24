@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-24T02:45:32.366375+00:00
+# Poly underdog paper state — 2026-12-24T05:53:38.499886+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **5** ($83.18)  ·  settled **626** (137W / 489L)
+- open **6** ($98.41)  ·  settled **626** (137W / 489L)
 - realized P&L **$-577.31**  ·  ROI **-6.0%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-24T02:16:19.536897+00:00
+- last scan: 2026-12-24T05:17:31.094362+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -42,6 +42,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Spotify's top song on Christmas 2026 be 'All I  | Yes | 0.316 | $17.57 | 2026-12-26T04:59:10.119180+00:00 |
 | Will Bitcoin reach $52,000 December 21-27? | Yes | 0.301 | $16.93 | 2026-12-28T05:00:10.764207+00:00 |
 | Will Russia capture all of Chasiv Yar by December 31 | Yes | 0.189 | $12.23 | 2027-01-01T04:59:10.476890+00:00 |
+| Will the price of Bitcoin be above $48,000 on Decemb | Yes | 0.180 | $15.23 | 2026-12-24T17:00:10.169404+00:00 |
 
 ## Settled
 | market | result | P&L |
