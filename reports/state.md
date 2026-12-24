@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-24T18:28:02.447073+00:00
+# Poly underdog paper state — 2026-12-24T21:36:35.415833+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **7** ($112.87)  ·  settled **627** (138W / 489L)
+- open **8** ($129.39)  ·  settled **627** (138W / 489L)
 - realized P&L **$-507.93**  ·  ROI **-5.2%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-24T17:52:31.875110+00:00
+- last scan: 2026-12-24T21:24:03.430110+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -44,6 +44,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Russia capture all of Chasiv Yar by December 31 | Yes | 0.189 | $12.23 | 2027-01-01T04:59:10.476890+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.311 | $12.49 | 2026-12-30T20:15:09.661837+00:00 |
 | Will "Avengers: Doomsday" gross at least $130M on it | No | 0.210 | $17.20 | 2026-12-27T12:00:10.719191+00:00 |
+| Will Bitcoin reach $50,000 on December 24? | Yes | 0.270 | $16.52 | 2026-12-25T05:00:10.798595+00:00 |
 
 ## Settled
 | market | result | P&L |
