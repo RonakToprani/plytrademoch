@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-25T07:00:02.753827+00:00
+# Poly underdog paper state — 2026-12-25T10:10:33.397123+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **20** ($337.00)  ·  settled **628** (138W / 490L)
+- open **22** ($371.60)  ·  settled **628** (138W / 490L)
 - realized P&L **$-524.45**  ·  ROI **-5.4%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-25T06:28:02.461551+00:00
+- last scan: 2026-12-25T09:59:37.659922+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -57,6 +57,8 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will any AI model reach a Chatbot Arena score of at  | Yes | 0.230 | $20.93 | 2027-01-01T04:59:16.335247+00:00 |
 | Will Export-control chip security become law this ye | No | 0.330 | $15.89 | 2027-01-01T04:59:11.121949+00:00 |
 | Next Muse Spark (1.4+) released by December 31, 2026 | Yes | 0.179 | $12.23 | 2027-01-01T04:59:11.879341+00:00 |
+| Will the highest score achieved by a SpaceXAI Grok m | Yes | 0.326 | $20.79 | 2027-01-01T04:59:12.019002+00:00 |
+| Will the total domestic gross for "The Hunger Games: | No | 0.210 | $13.81 | 2027-01-01T04:59:09.642119+00:00 |
 
 ## Settled
 | market | result | P&L |
