@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-25T13:18:50.534373+00:00
+# Poly underdog paper state — 2026-12-25T16:27:45.240085+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **22** ($371.60)  ·  settled **628** (138W / 490L)
+- open **23** ($386.26)  ·  settled **628** (138W / 490L)
 - realized P&L **$-524.45**  ·  ROI **-5.4%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-25T13:00:57.092664+00:00
+- last scan: 2026-12-25T16:02:15.512445+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -59,6 +59,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Next Muse Spark (1.4+) released by December 31, 2026 | Yes | 0.179 | $12.23 | 2027-01-01T04:59:11.879341+00:00 |
 | Will the highest score achieved by a SpaceXAI Grok m | Yes | 0.326 | $20.79 | 2027-01-01T04:59:12.019002+00:00 |
 | Will the total domestic gross for "The Hunger Games: | No | 0.210 | $13.81 | 2027-01-01T04:59:09.642119+00:00 |
+| Next Grok Model (4.8+) released by December 31, 2026 | Yes | 0.330 | $14.66 | 2027-01-01T04:59:11.813696+00:00 |
 
 ## Settled
 | market | result | P&L |
