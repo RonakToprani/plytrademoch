@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-25T16:27:45.240085+00:00
+# Poly underdog paper state — 2026-12-25T19:34:57.701234+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **23** ($386.26)  ·  settled **628** (138W / 490L)
-- realized P&L **$-524.45**  ·  ROI **-5.4%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-25T16:02:15.512445+00:00
+- open **22** ($369.79)  ·  settled **629** (138W / 491L)
+- realized P&L **$-540.92**  ·  ROI **-5.6%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-25T19:03:30.894694+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -44,7 +44,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Russia capture all of Chasiv Yar by December 31 | Yes | 0.189 | $12.23 | 2027-01-01T04:59:10.476890+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.311 | $12.49 | 2026-12-30T20:15:09.661837+00:00 |
 | Will "Avengers: Doomsday" gross at least $130M on it | No | 0.210 | $17.20 | 2026-12-27T12:00:10.719191+00:00 |
-| Will the price of Bitcoin be above $50,000 on Decemb | Yes | 0.309 | $16.47 | 2026-12-25T17:00:11.172442+00:00 |
 | Will USD be between 3.0M and 3.5M Iranian rials on D | Yes | 0.220 | $19.43 | 2026-12-31T23:59:10.021418+00:00 |
 | Houthis capture Taiz city by December 31? | Yes | 0.179 | $14.72 | 2027-01-01T04:59:09.925398+00:00 |
 | Will there be at least 10000 measles cases in the U. | No | 0.241 | $20.95 | 2027-01-01T04:59:11.114468+00:00 |
@@ -64,6 +63,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will the price of Bitcoin be above $50,000 on Decemb | LOST | -16.47 |
 | Will Bitcoin reach $50,000 on December 24? | LOST | -16.52 |
 | Will the price of Bitcoin be above $48,000 on Decemb | WON | +69.38 |
 | Will the price of Bitcoin be above $46,000 on Decemb | LOST | -14.65 |
@@ -123,7 +123,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Gukesh Dommaraju vs. Javokhir Sindarov end in a | WON | +41.27 |
 | Will FC Barcelona vs. Manchester City FC end in a dr | LOST | -20.42 |
 | Will FURIA Win the PGL Major Singapore 2026? | WON | +73.09 |
-| Will the Swiss National Bank make no change to the S | LOST | -14.91 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -148,4 +147,4 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | 0.15–0.20 | 162 | 16% | +3% |
 | 0.20–0.25 | 147 | 24% | +4% |
 | 0.25–0.30 | 162 | 24% | -9% |
-| 0.30–0.33 | 140 | 26% | -17% |
+| 0.30–0.33 | 141 | 26% | -18% |
