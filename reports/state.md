@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-25T00:43:43.805176+00:00
+# Poly underdog paper state — 2026-12-25T03:52:24.459033+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **10** ($165.29)  ·  settled **627** (138W / 489L)
+- open **11** ($180.01)  ·  settled **627** (138W / 489L)
 - realized P&L **$-507.93**  ·  ROI **-5.2%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-25T00:25:18.788416+00:00
+- last scan: 2026-12-25T03:26:34.252861+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -47,6 +47,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin reach $50,000 on December 24? | Yes | 0.270 | $16.52 | 2026-12-25T05:00:10.798595+00:00 |
 | Will the price of Bitcoin be above $50,000 on Decemb | Yes | 0.309 | $16.47 | 2026-12-25T17:00:11.172442+00:00 |
 | Will USD be between 3.0M and 3.5M Iranian rials on D | Yes | 0.220 | $19.43 | 2026-12-31T23:59:10.021418+00:00 |
+| Houthis capture Taiz city by December 31? | Yes | 0.179 | $14.72 | 2027-01-01T04:59:09.925398+00:00 |
 
 ## Settled
 | market | result | P&L |
