@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-25T03:52:24.459033+00:00
+# Poly underdog paper state — 2026-12-25T07:00:02.753827+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **11** ($180.01)  ·  settled **627** (138W / 489L)
-- realized P&L **$-507.93**  ·  ROI **-5.2%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-25T03:26:34.252861+00:00
+- open **20** ($337.00)  ·  settled **628** (138W / 490L)
+- realized P&L **$-524.45**  ·  ROI **-5.4%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-25T06:28:02.461551+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -44,14 +44,24 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Russia capture all of Chasiv Yar by December 31 | Yes | 0.189 | $12.23 | 2027-01-01T04:59:10.476890+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.311 | $12.49 | 2026-12-30T20:15:09.661837+00:00 |
 | Will "Avengers: Doomsday" gross at least $130M on it | No | 0.210 | $17.20 | 2026-12-27T12:00:10.719191+00:00 |
-| Will Bitcoin reach $50,000 on December 24? | Yes | 0.270 | $16.52 | 2026-12-25T05:00:10.798595+00:00 |
 | Will the price of Bitcoin be above $50,000 on Decemb | Yes | 0.309 | $16.47 | 2026-12-25T17:00:11.172442+00:00 |
 | Will USD be between 3.0M and 3.5M Iranian rials on D | Yes | 0.220 | $19.43 | 2026-12-31T23:59:10.021418+00:00 |
 | Houthis capture Taiz city by December 31? | Yes | 0.179 | $14.72 | 2027-01-01T04:59:09.925398+00:00 |
+| Will there be at least 10000 measles cases in the U. | No | 0.241 | $20.95 | 2027-01-01T04:59:11.114468+00:00 |
+| Will 4 Jensen Huang affairs be reported by December  | No | 0.330 | $15.89 | 2027-01-01T04:59:11.883695+00:00 |
+| Will Bitcoin reach $55,000 in December? | Yes | 0.170 | $14.59 | 2027-01-01T05:00:12.587302+00:00 |
+| Will Bitcoin reach $55,000 by December 31, 2026? | Yes | 0.172 | $15.42 | 2027-01-01T05:00:13.323013+00:00 |
+| Will Sheikh Hasina return to Bangladesh by December  | Yes | 0.203 | $18.47 | 2027-01-01T04:59:14.140815+00:00 |
+| Will NVIDIA be the second-largest company in the wor | Yes | 0.251 | $20.67 | 2027-01-01T04:59:14.856567+00:00 |
+| Will Ethereum dip to $1,400 in December? | Yes | 0.200 | $18.47 | 2027-01-01T05:00:15.542449+00:00 |
+| Will any AI model reach a Chatbot Arena score of at  | Yes | 0.230 | $20.93 | 2027-01-01T04:59:16.335247+00:00 |
+| Will Export-control chip security become law this ye | No | 0.330 | $15.89 | 2027-01-01T04:59:11.121949+00:00 |
+| Next Muse Spark (1.4+) released by December 31, 2026 | Yes | 0.179 | $12.23 | 2027-01-01T04:59:11.879341+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will Bitcoin reach $50,000 on December 24? | LOST | -16.52 |
 | Will the price of Bitcoin be above $48,000 on Decemb | WON | +69.38 |
 | Will the price of Bitcoin be above $46,000 on Decemb | LOST | -14.65 |
 | Will Bitcoin reach $50,000 on December 22? | LOST | -14.20 |
@@ -111,7 +121,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will FC Barcelona vs. Manchester City FC end in a dr | LOST | -20.42 |
 | Will FURIA Win the PGL Major Singapore 2026? | WON | +73.09 |
 | Will the Swiss National Bank make no change to the S | LOST | -14.91 |
-| Netanyahu out by December 13, 2026? | LOST | -17.92 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -135,5 +144,5 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 162 | 16% | +3% |
 | 0.20–0.25 | 147 | 24% | +4% |
-| 0.25–0.30 | 161 | 24% | -9% |
+| 0.25–0.30 | 162 | 24% | -9% |
 | 0.30–0.33 | 140 | 26% | -17% |
