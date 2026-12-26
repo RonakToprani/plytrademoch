@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-26T08:09:50.881039+00:00
+# Poly underdog paper state — 2026-12-26T11:18:20.733279+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **21** ($345.57)  ·  settled **631** (138W / 493L)
+- open **22** ($356.76)  ·  settled **631** (138W / 493L)
 - realized P&L **$-578.42**  ·  ROI **-5.9%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-26T07:38:52.293563+00:00
+- last scan: 2026-12-26T10:40:14.599776+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -58,6 +58,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the total domestic gross for "The Hunger Games: | No | 0.210 | $13.81 | 2027-01-01T04:59:09.642119+00:00 |
 | Next Grok Model (4.8+) released by December 31, 2026 | Yes | 0.330 | $14.66 | 2027-01-01T04:59:11.813696+00:00 |
 | Will the price of Bitcoin be above $50,000 on Decemb | Yes | 0.327 | $13.28 | 2026-12-26T17:00:10.742555+00:00 |
+| Will Max Martin attend Taylor Swift's wedding? | Yes | 0.290 | $11.19 | 2026-12-31T00:00:12.390004+00:00 |
 
 ## Settled
 | market | result | P&L |
