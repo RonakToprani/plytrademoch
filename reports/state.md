@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-25T22:42:58.249384+00:00
+# Poly underdog paper state — 2026-12-26T01:52:16.147400+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,16 +30,14 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **22** ($369.79)  ·  settled **629** (138W / 491L)
-- realized P&L **$-540.92**  ·  ROI **-5.6%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-25T22:34:56.467225+00:00
+- open **20** ($332.29)  ·  settled **631** (138W / 493L)
+- realized P&L **$-578.42**  ·  ROI **-5.9%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-26T01:36:15.708411+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
 |---|---|---|---|---|
 | Will Elif Eralp be the next Governing Mayor of Berli | No | 0.304 | $16.52 | 2026-09-20T23:59:07.655567+00:00 |
-| US x Iran effective ceasefire continues through Dece | No | 0.223 | $19.93 | 2026-12-23T04:59:10.104805+00:00 |
-| Will Spotify's top song on Christmas 2026 be 'All I  | Yes | 0.316 | $17.57 | 2026-12-26T04:59:10.119180+00:00 |
 | Will Bitcoin reach $52,000 December 21-27? | Yes | 0.301 | $16.93 | 2026-12-28T05:00:10.764207+00:00 |
 | Will Russia capture all of Chasiv Yar by December 31 | Yes | 0.189 | $12.23 | 2027-01-01T04:59:10.476890+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.311 | $12.49 | 2026-12-30T20:15:09.661837+00:00 |
@@ -68,6 +66,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $48,000 on Decemb | WON | +69.38 |
 | Will the price of Bitcoin be above $46,000 on Decemb | LOST | -14.65 |
 | Will Bitcoin reach $50,000 on December 22? | LOST | -14.20 |
+| Will Spotify's top song on Christmas 2026 be 'All I  | LOST | -17.57 |
 | Will the price of Bitcoin be above $46,000 on Decemb | LOST | -20.26 |
 | Next Claude Opus (5.6+) released by December 21, 202 | LOST | -19.43 |
 | Spread: Spurs (-15.5) | LOST | -13.41 |
@@ -77,6 +76,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Ethereum be above $1,500 on Decemb | LOST | -19.93 |
 | Will the price of Bitcoin be above $46,000 on Decemb | LOST | -20.42 |
 | Will the price of Ethereum be above $1,500 on Decemb | LOST | -20.95 |
+| US x Iran effective ceasefire continues through Dece | LOST | -19.93 |
 | Exact Score: Any Other Score? | LOST | -10.93 |
 | Will the price of Bitcoin be above $46,000 on Decemb | WON | +44.23 |
 | Will Ethereum dip to $1,300 December 14-20? | LOST | -14.59 |
@@ -121,8 +121,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Erling Haaland rank in Google’s Top 5 Most Sear | LOST | -18.27 |
 | Will Bitcoin dip to $42,000 December 7-13? | LOST | -19.43 |
 | Will Gukesh Dommaraju vs. Javokhir Sindarov end in a | WON | +41.27 |
-| Will FC Barcelona vs. Manchester City FC end in a dr | LOST | -20.42 |
-| Will FURIA Win the PGL Major Singapore 2026? | WON | +73.09 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -145,6 +143,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 162 | 16% | +3% |
-| 0.20–0.25 | 147 | 24% | +4% |
+| 0.20–0.25 | 148 | 24% | +3% |
 | 0.25–0.30 | 162 | 24% | -9% |
-| 0.30–0.33 | 141 | 26% | -18% |
+| 0.30–0.33 | 142 | 26% | -18% |
