@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-26T14:26:08.818029+00:00
+# Poly underdog paper state — 2026-12-26T17:35:04.647777+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **23** ($377.84)  ·  settled **631** (138W / 493L)
-- realized P&L **$-578.42**  ·  ROI **-5.9%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-26T14:11:42.778529+00:00
+- open **22** ($356.76)  ·  settled **632** (138W / 494L)
+- realized P&L **$-599.50**  ·  ROI **-6.1%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-26T17:13:04.892273+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -59,11 +59,11 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Next Grok Model (4.8+) released by December 31, 2026 | Yes | 0.330 | $14.66 | 2027-01-01T04:59:11.813696+00:00 |
 | Will the price of Bitcoin be above $50,000 on Decemb | Yes | 0.327 | $13.28 | 2026-12-26T17:00:10.742555+00:00 |
 | Will Max Martin attend Taylor Swift's wedding? | Yes | 0.290 | $11.19 | 2026-12-31T00:00:12.390004+00:00 |
-| W15 Monastir: Gala Ivanovic vs Sophia Biolay | Sophia Biolay | 0.180 | $21.08 | 2027-01-02T09:00:10.976065+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| W15 Monastir: Gala Ivanovic vs Sophia Biolay | LOST | -21.08 |
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -16.47 |
 | Will Bitcoin reach $50,000 on December 24? | LOST | -16.52 |
 | Will the price of Bitcoin be above $48,000 on Decemb | WON | +69.38 |
@@ -123,7 +123,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Ethereum dip to $1,200 December 7-13? | LOST | -13.54 |
 | Will Erling Haaland rank in Google’s Top 5 Most Sear | LOST | -18.27 |
 | Will Bitcoin dip to $42,000 December 7-13? | LOST | -19.43 |
-| Will Gukesh Dommaraju vs. Javokhir Sindarov end in a | WON | +41.27 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -145,7 +144,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | bucket | n | win% | ROI |
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
-| 0.15–0.20 | 162 | 16% | +3% |
+| 0.15–0.20 | 163 | 16% | +2% |
 | 0.20–0.25 | 148 | 24% | +3% |
 | 0.25–0.30 | 162 | 24% | -9% |
 | 0.30–0.33 | 142 | 26% | -18% |
