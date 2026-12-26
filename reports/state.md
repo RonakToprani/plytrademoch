@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-26T11:18:20.733279+00:00
+# Poly underdog paper state — 2026-12-26T14:26:08.818029+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **22** ($356.76)  ·  settled **631** (138W / 493L)
+- open **23** ($377.84)  ·  settled **631** (138W / 493L)
 - realized P&L **$-578.42**  ·  ROI **-5.9%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-26T10:40:14.599776+00:00
+- last scan: 2026-12-26T14:11:42.778529+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -59,6 +59,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Next Grok Model (4.8+) released by December 31, 2026 | Yes | 0.330 | $14.66 | 2027-01-01T04:59:11.813696+00:00 |
 | Will the price of Bitcoin be above $50,000 on Decemb | Yes | 0.327 | $13.28 | 2026-12-26T17:00:10.742555+00:00 |
 | Will Max Martin attend Taylor Swift's wedding? | Yes | 0.290 | $11.19 | 2026-12-31T00:00:12.390004+00:00 |
+| W15 Monastir: Gala Ivanovic vs Sophia Biolay | Sophia Biolay | 0.180 | $21.08 | 2027-01-02T09:00:10.976065+00:00 |
 
 ## Settled
 | market | result | P&L |
