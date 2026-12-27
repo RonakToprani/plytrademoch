@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-27T12:25:08.415318+00:00
+# Poly underdog paper state — 2026-12-27T15:33:07.861387+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **23** ($378.97)  ·  settled **634** (138W / 496L)
-- realized P&L **$-629.41**  ·  ROI **-6.4%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-27T11:50:54.429342+00:00
+- open **22** ($361.75)  ·  settled **635** (138W / 497L)
+- realized P&L **$-646.63**  ·  ROI **-6.6%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-27T15:22:26.860214+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -59,11 +59,11 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Next Grok Model (4.8+) released by December 31, 2026 | Yes | 0.330 | $14.66 | 2027-01-01T04:59:11.813696+00:00 |
 | Will Max Martin attend Taylor Swift's wedding? | Yes | 0.290 | $11.19 | 2026-12-31T00:00:12.390004+00:00 |
 | Will the price of Bitcoin be above $50,000 on Decemb | Yes | 0.307 | $18.27 | 2026-12-27T17:00:09.819358+00:00 |
-| W15 Monastir: Amarni Banks vs Gala Ivanovic | Gala Ivanovic | 0.290 | $17.22 | 2027-01-03T09:00:10.609929+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| W15 Monastir: Amarni Banks vs Gala Ivanovic | LOST | -17.22 |
 | Will Bitcoin reach $50,000 on December 26? | LOST | -16.63 |
 | W15 Monastir: Gala Ivanovic vs Sophia Biolay | LOST | -21.08 |
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -13.28 |
@@ -123,7 +123,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $52,000 on Decemb | LOST | -15.88 |
 | Will the price of Bitcoin be above $50,000 on Decemb | WON | +76.71 |
 | Next Israeli government formed by December 11, 2026? | LOST | -13.54 |
-| Will Ethereum dip to $1,200 December 7-13? | LOST | -13.54 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -147,5 +146,5 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 163 | 16% | +2% |
 | 0.20–0.25 | 148 | 24% | +3% |
-| 0.25–0.30 | 162 | 24% | -9% |
+| 0.25–0.30 | 163 | 24% | -10% |
 | 0.30–0.33 | 144 | 26% | -19% |
