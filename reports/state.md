@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-27T09:17:00.992542+00:00
+# Poly underdog paper state — 2026-12-27T12:25:08.415318+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **22** ($361.75)  ·  settled **634** (138W / 496L)
+- open **23** ($378.97)  ·  settled **634** (138W / 496L)
 - realized P&L **$-629.41**  ·  ROI **-6.4%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-27T08:49:35.399341+00:00
+- last scan: 2026-12-27T11:50:54.429342+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -59,6 +59,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Next Grok Model (4.8+) released by December 31, 2026 | Yes | 0.330 | $14.66 | 2027-01-01T04:59:11.813696+00:00 |
 | Will Max Martin attend Taylor Swift's wedding? | Yes | 0.290 | $11.19 | 2026-12-31T00:00:12.390004+00:00 |
 | Will the price of Bitcoin be above $50,000 on Decemb | Yes | 0.307 | $18.27 | 2026-12-27T17:00:09.819358+00:00 |
+| W15 Monastir: Amarni Banks vs Gala Ivanovic | Gala Ivanovic | 0.290 | $17.22 | 2027-01-03T09:00:10.609929+00:00 |
 
 ## Settled
 | market | result | P&L |
