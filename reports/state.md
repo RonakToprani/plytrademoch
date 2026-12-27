@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-27T02:59:05.962483+00:00
+# Poly underdog paper state — 2026-12-27T06:07:35.619894+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **22** ($360.11)  ·  settled **633** (138W / 495L)
-- realized P&L **$-612.78**  ·  ROI **-6.2%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-27T02:47:04.486011+00:00
+- open **21** ($343.48)  ·  settled **634** (138W / 496L)
+- realized P&L **$-629.41**  ·  ROI **-6.4%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-27T05:48:20.630811+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -58,11 +58,11 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the total domestic gross for "The Hunger Games: | No | 0.210 | $13.81 | 2027-01-01T04:59:09.642119+00:00 |
 | Next Grok Model (4.8+) released by December 31, 2026 | Yes | 0.330 | $14.66 | 2027-01-01T04:59:11.813696+00:00 |
 | Will Max Martin attend Taylor Swift's wedding? | Yes | 0.290 | $11.19 | 2026-12-31T00:00:12.390004+00:00 |
-| Will Bitcoin reach $50,000 on December 26? | Yes | 0.318 | $16.63 | 2026-12-27T05:00:10.435941+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will Bitcoin reach $50,000 on December 26? | LOST | -16.63 |
 | W15 Monastir: Gala Ivanovic vs Sophia Biolay | LOST | -21.08 |
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -13.28 |
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -16.47 |
@@ -122,7 +122,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $50,000 on Decemb | WON | +76.71 |
 | Next Israeli government formed by December 11, 2026? | LOST | -13.54 |
 | Will Ethereum dip to $1,200 December 7-13? | LOST | -13.54 |
-| Will Erling Haaland rank in Google’s Top 5 Most Sear | LOST | -18.27 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -147,4 +146,4 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | 0.15–0.20 | 163 | 16% | +2% |
 | 0.20–0.25 | 148 | 24% | +3% |
 | 0.25–0.30 | 162 | 24% | -9% |
-| 0.30–0.33 | 143 | 26% | -19% |
+| 0.30–0.33 | 144 | 26% | -19% |
