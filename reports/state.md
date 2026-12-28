@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-28T04:05:54.659362+00:00
+# Poly underdog paper state — 2026-12-28T07:13:33.975535+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,15 +30,14 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **22** ($360.16)  ·  settled **636** (138W / 498L)
-- realized P&L **$-664.90**  ·  ROI **-6.7%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-28T03:57:57.095113+00:00
+- open **21** ($343.23)  ·  settled **637** (138W / 499L)
+- realized P&L **$-681.83**  ·  ROI **-6.9%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-28T06:59:21.634763+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
 |---|---|---|---|---|
 | Will Elif Eralp be the next Governing Mayor of Berli | No | 0.304 | $16.52 | 2026-09-20T23:59:07.655567+00:00 |
-| Will Bitcoin reach $52,000 December 21-27? | Yes | 0.301 | $16.93 | 2026-12-28T05:00:10.764207+00:00 |
 | Will Russia capture all of Chasiv Yar by December 31 | Yes | 0.189 | $12.23 | 2027-01-01T04:59:10.476890+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.311 | $12.49 | 2026-12-30T20:15:09.661837+00:00 |
 | Will "Avengers: Doomsday" gross at least $130M on it | No | 0.210 | $17.20 | 2026-12-27T12:00:10.719191+00:00 |
@@ -72,6 +71,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin reach $50,000 on December 24? | LOST | -16.52 |
 | Will the price of Bitcoin be above $48,000 on Decemb | WON | +69.38 |
 | Will the price of Bitcoin be above $46,000 on Decemb | LOST | -14.65 |
+| Will Bitcoin reach $52,000 December 21-27? | LOST | -16.93 |
 | Will Bitcoin reach $50,000 on December 22? | LOST | -14.20 |
 | Will Spotify's top song on Christmas 2026 be 'All I  | LOST | -17.57 |
 | Will the price of Bitcoin be above $46,000 on Decemb | LOST | -20.26 |
@@ -122,7 +122,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Ethereum be above $1,500 on Decemb | LOST | -16.53 |
 | US x Iran effective ceasefire continues through Dece | LOST | -17.92 |
 | Will the price of Bitcoin be above $52,000 on Decemb | LOST | -15.88 |
-| Will the price of Bitcoin be above $50,000 on Decemb | WON | +76.71 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -147,4 +146,4 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | 0.15–0.20 | 163 | 16% | +2% |
 | 0.20–0.25 | 148 | 24% | +3% |
 | 0.25–0.30 | 163 | 24% | -10% |
-| 0.30–0.33 | 145 | 26% | -20% |
+| 0.30–0.33 | 146 | 25% | -21% |
