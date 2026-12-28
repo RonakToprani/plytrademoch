@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-28T19:45:56.227128+00:00
+# Poly underdog paper state — 2026-12-28T22:54:54.320612+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **21** ($343.23)  ·  settled **637** (138W / 499L)
+- open **23** ($376.97)  ·  settled **637** (138W / 499L)
 - realized P&L **$-681.83**  ·  ROI **-6.9%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-28T19:34:46.399656+00:00
+- last scan: 2026-12-28T22:36:02.732886+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -58,6 +58,8 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Next Grok Model (4.8+) released by December 31, 2026 | Yes | 0.330 | $14.66 | 2027-01-01T04:59:11.813696+00:00 |
 | Will Max Martin attend Taylor Swift's wedding? | Yes | 0.290 | $11.19 | 2026-12-31T00:00:12.390004+00:00 |
 | Will Frank Ocean release a new song in 2026? | Yes | 0.285 | $16.68 | 2027-01-02T07:59:10.843373+00:00 |
+| Will Bitcoin reach $49,000 on December 28? | No | 0.240 | $17.22 | 2026-12-29T05:00:10.415573+00:00 |
+| Israel military action against Lebanon on December 2 | Yes | 0.326 | $16.52 | 2026-12-30T04:59:10.620246+00:00 |
 
 ## Settled
 | market | result | P&L |
