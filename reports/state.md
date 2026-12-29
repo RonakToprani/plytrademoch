@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-28T22:54:54.320612+00:00
+# Poly underdog paper state — 2026-12-29T02:01:56.445487+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **23** ($376.97)  ·  settled **637** (138W / 499L)
-- realized P&L **$-681.83**  ·  ROI **-6.9%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-28T22:36:02.732886+00:00
+- open **21** ($342.55)  ·  settled **639** (139W / 500L)
+- realized P&L **$-634.35**  ·  ROI **-6.4%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-29T01:37:27.759402+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -40,7 +40,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Elif Eralp be the next Governing Mayor of Berli | No | 0.304 | $16.52 | 2026-09-20T23:59:07.655567+00:00 |
 | Will Russia capture all of Chasiv Yar by December 31 | Yes | 0.189 | $12.23 | 2027-01-01T04:59:10.476890+00:00 |
 | Exact Score: Any Other Score? | Yes | 0.311 | $12.49 | 2026-12-30T20:15:09.661837+00:00 |
-| Will "Avengers: Doomsday" gross at least $130M on it | No | 0.210 | $17.20 | 2026-12-27T12:00:10.719191+00:00 |
 | Will USD be between 3.0M and 3.5M Iranian rials on D | Yes | 0.220 | $19.43 | 2026-12-31T23:59:10.021418+00:00 |
 | Houthis capture Taiz city by December 31? | Yes | 0.179 | $14.72 | 2027-01-01T04:59:09.925398+00:00 |
 | Will there be at least 10000 measles cases in the U. | No | 0.241 | $20.95 | 2027-01-01T04:59:11.114468+00:00 |
@@ -58,12 +57,12 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Next Grok Model (4.8+) released by December 31, 2026 | Yes | 0.330 | $14.66 | 2027-01-01T04:59:11.813696+00:00 |
 | Will Max Martin attend Taylor Swift's wedding? | Yes | 0.290 | $11.19 | 2026-12-31T00:00:12.390004+00:00 |
 | Will Frank Ocean release a new song in 2026? | Yes | 0.285 | $16.68 | 2027-01-02T07:59:10.843373+00:00 |
-| Will Bitcoin reach $49,000 on December 28? | No | 0.240 | $17.22 | 2026-12-29T05:00:10.415573+00:00 |
 | Israel military action against Lebanon on December 2 | Yes | 0.326 | $16.52 | 2026-12-30T04:59:10.620246+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will Bitcoin reach $49,000 on December 28? | LOST | -17.22 |
 | W15 Monastir: Amarni Banks vs Gala Ivanovic | LOST | -17.22 |
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -18.27 |
 | Will Bitcoin reach $50,000 on December 26? | LOST | -16.63 |
@@ -71,6 +70,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -13.28 |
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -16.47 |
 | Will Bitcoin reach $50,000 on December 24? | LOST | -16.52 |
+| Will "Avengers: Doomsday" gross at least $130M on it | WON | +64.70 |
 | Will the price of Bitcoin be above $48,000 on Decemb | WON | +69.38 |
 | Will the price of Bitcoin be above $46,000 on Decemb | LOST | -14.65 |
 | Will Bitcoin reach $52,000 December 21-27? | LOST | -16.93 |
@@ -122,8 +122,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Trump declassifies new UFO files by December 15? | LOST | -17.67 |
 | Will the price of Bitcoin be above $46,000 on Decemb | LOST | -19.43 |
 | Will the price of Ethereum be above $1,500 on Decemb | LOST | -16.53 |
-| US x Iran effective ceasefire continues through Dece | LOST | -17.92 |
-| Will the price of Bitcoin be above $52,000 on Decemb | LOST | -15.88 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -146,6 +144,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 163 | 16% | +2% |
-| 0.20–0.25 | 148 | 24% | +3% |
+| 0.20–0.25 | 150 | 24% | +5% |
 | 0.25–0.30 | 163 | 24% | -10% |
 | 0.30–0.33 | 146 | 25% | -21% |
