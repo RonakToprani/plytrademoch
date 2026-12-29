@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-29T14:34:50.636568+00:00
+# Poly underdog paper state — 2026-12-29T17:43:02.031592+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **21** ($342.55)  ·  settled **639** (139W / 500L)
-- realized P&L **$-634.35**  ·  ROI **-6.4%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-29T14:12:45.439029+00:00
+- open **20** ($326.03)  ·  settled **640** (140W / 500L)
+- realized P&L **$-600.15**  ·  ROI **-6.0%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-29T17:14:04.057161+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -57,11 +57,11 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Next Grok Model (4.8+) released by December 31, 2026 | Yes | 0.330 | $14.66 | 2027-01-01T04:59:11.813696+00:00 |
 | Will Max Martin attend Taylor Swift's wedding? | Yes | 0.290 | $11.19 | 2026-12-31T00:00:12.390004+00:00 |
 | Will Frank Ocean release a new song in 2026? | Yes | 0.285 | $16.68 | 2027-01-02T07:59:10.843373+00:00 |
-| Israel military action against Lebanon on December 2 | Yes | 0.326 | $16.52 | 2026-12-30T04:59:10.620246+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Israel military action against Lebanon on December 2 | WON | +34.20 |
 | Will Bitcoin reach $49,000 on December 28? | LOST | -17.22 |
 | W15 Monastir: Amarni Banks vs Gala Ivanovic | LOST | -17.22 |
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -18.27 |
@@ -121,7 +121,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Map Handicap: FURIA (-1.5) vs Spirit (+1.5) | LOST | -17.92 |
 | Trump declassifies new UFO files by December 15? | LOST | -17.67 |
 | Will the price of Bitcoin be above $46,000 on Decemb | LOST | -19.43 |
-| Will the price of Ethereum be above $1,500 on Decemb | LOST | -16.53 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -146,4 +145,4 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | 0.15–0.20 | 163 | 16% | +2% |
 | 0.20–0.25 | 150 | 24% | +5% |
 | 0.25–0.30 | 163 | 24% | -10% |
-| 0.30–0.33 | 146 | 25% | -21% |
+| 0.30–0.33 | 147 | 26% | -19% |
