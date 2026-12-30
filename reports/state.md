@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-30T18:51:55.431928+00:00
+# Poly underdog paper state — 2026-12-30T22:00:57.462800+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **22** ($361.84)  ·  settled **640** (140W / 500L)
+- open **23** ($379.71)  ·  settled **640** (140W / 500L)
 - realized P&L **$-600.15**  ·  ROI **-6.0%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-30T18:24:36.029386+00:00
+- last scan: 2026-12-30T21:25:52.313626+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -59,6 +59,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Frank Ocean release a new song in 2026? | Yes | 0.285 | $16.68 | 2027-01-02T07:59:10.843373+00:00 |
 | US x Iran effective ceasefire continues through Janu | No | 0.260 | $18.61 | 2027-01-09T04:59:10.084754+00:00 |
 | US x Cuba effective ceasefire continues through Janu | No | 0.190 | $17.20 | 2027-01-06T04:59:11.057141+00:00 |
+| Israel x Iran ceasefire continues through January 5, | No | 0.200 | $17.87 | 2027-01-06T04:59:10.452346+00:00 |
 
 ## Settled
 | market | result | P&L |
