@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-30T03:09:16.187770+00:00
+# Poly underdog paper state — 2026-12-30T06:18:25.385608+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **20** ($326.03)  ·  settled **640** (140W / 500L)
+- open **21** ($344.64)  ·  settled **640** (140W / 500L)
 - realized P&L **$-600.15**  ·  ROI **-6.0%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-30T02:47:56.961074+00:00
+- last scan: 2026-12-30T05:49:13.061740+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -57,6 +57,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Next Grok Model (4.8+) released by December 31, 2026 | Yes | 0.330 | $14.66 | 2027-01-01T04:59:11.813696+00:00 |
 | Will Max Martin attend Taylor Swift's wedding? | Yes | 0.290 | $11.19 | 2026-12-31T00:00:12.390004+00:00 |
 | Will Frank Ocean release a new song in 2026? | Yes | 0.285 | $16.68 | 2027-01-02T07:59:10.843373+00:00 |
+| US x Iran effective ceasefire continues through Janu | No | 0.260 | $18.61 | 2027-01-09T04:59:10.084754+00:00 |
 
 ## Settled
 | market | result | P&L |
