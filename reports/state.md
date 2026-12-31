@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-31T16:47:04.268535+00:00
+# Poly underdog paper state — 2026-12-31T19:55:05.324982+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **24** ($404.70)  ·  settled **641** (140W / 501L)
-- realized P&L **$-612.64**  ·  ROI **-6.2%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-31T16:33:57.139608+00:00
+- open **23** ($385.83)  ·  settled **642** (140W / 502L)
+- realized P&L **$-631.51**  ·  ROI **-6.3%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2026-12-31T19:35:08.848627+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -60,11 +60,11 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | US x Cuba effective ceasefire continues through Janu | No | 0.190 | $17.20 | 2027-01-06T04:59:11.057141+00:00 |
 | Israel x Iran ceasefire continues through January 5, | No | 0.200 | $17.87 | 2027-01-06T04:59:10.452346+00:00 |
 | Will Bitcoin reach $52,000 December 28-January 3? | No | 0.260 | $18.61 | 2027-01-04T05:00:10.771837+00:00 |
-| Will the price of Bitcoin be above $52,000 on Decemb | Yes | 0.272 | $18.87 | 2026-12-31T17:00:11.383192+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will the price of Bitcoin be above $52,000 on Decemb | LOST | -18.87 |
 | Israel military action against Lebanon on December 2 | WON | +34.20 |
 | Will Bitcoin reach $49,000 on December 28? | LOST | -17.22 |
 | W15 Monastir: Amarni Banks vs Gala Ivanovic | LOST | -17.22 |
@@ -124,7 +124,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will GPT Astra 6.3+ be released on December 11, 2026 | LOST | -17.53 |
 | Exact Score: Any Other Score? | LOST | -16.53 |
 | Map Handicap: FURIA (-1.5) vs Spirit (+1.5) | LOST | -17.92 |
-| Trump declassifies new UFO files by December 15? | LOST | -17.67 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -148,5 +147,5 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 163 | 16% | +2% |
 | 0.20–0.25 | 150 | 24% | +5% |
-| 0.25–0.30 | 163 | 24% | -10% |
+| 0.25–0.30 | 164 | 24% | -10% |
 | 0.30–0.33 | 148 | 26% | -19% |
