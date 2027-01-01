@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2027-01-01T02:13:11.908158+00:00
+# Poly underdog paper state — 2027-01-01T05:21:30.366490+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **23** ($376.71)  ·  settled **645** (141W / 504L)
-- realized P&L **$-617.68**  ·  ROI **-6.2%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2027-01-01T01:37:46.656374+00:00
+- open **23** ($380.52)  ·  settled **646** (142W / 504L)
+- realized P&L **$-587.92**  ·  ROI **-5.9%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2027-01-01T05:09:18.015940+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -51,7 +51,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Next Muse Spark (1.4+) released by December 31, 2026 | Yes | 0.179 | $12.23 | 2027-01-01T04:59:11.879341+00:00 |
 | Will the highest score achieved by a SpaceXAI Grok m | Yes | 0.326 | $20.79 | 2027-01-01T04:59:12.019002+00:00 |
 | Will the total domestic gross for "The Hunger Games: | No | 0.210 | $13.81 | 2027-01-01T04:59:09.642119+00:00 |
-| Next Grok Model (4.8+) released by December 31, 2026 | Yes | 0.330 | $14.66 | 2027-01-01T04:59:11.813696+00:00 |
 | Will Max Martin attend Taylor Swift's wedding? | Yes | 0.290 | $11.19 | 2026-12-31T00:00:12.390004+00:00 |
 | Will Frank Ocean release a new song in 2026? | Yes | 0.285 | $16.68 | 2027-01-02T07:59:10.843373+00:00 |
 | US x Cuba effective ceasefire continues through Janu | No | 0.190 | $17.20 | 2027-01-06T04:59:11.057141+00:00 |
@@ -60,6 +59,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will there be exactly 0 confirmed VEI 4 or higher vo | No | 0.292 | $13.54 | 2027-01-01T04:59:09.575753+00:00 |
 | Will the price of Bitcoin be above $50,000 on Januar | Yes | 0.290 | $17.22 | 2027-01-01T17:00:09.938030+00:00 |
 | Will Ethereum reach $1,700 December 28-January 3? | Yes | 0.204 | $17.87 | 2027-01-04T05:00:10.727192+00:00 |
+| US x Iran effective ceasefire continues through Janu | No | 0.200 | $18.47 | 2027-01-03T04:59:08.016150+00:00 |
 
 ## Settled
 | market | result | P&L |
@@ -73,6 +73,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin reach $50,000 on December 26? | LOST | -16.63 |
 | W15 Monastir: Gala Ivanovic vs Sophia Biolay | LOST | -21.08 |
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -13.28 |
+| Next Grok Model (4.8+) released by December 31, 2026 | WON | +29.76 |
 | Will NVIDIA be the second-largest company in the wor | LOST | -20.67 |
 | Will Sheikh Hasina return to Bangladesh by December  | LOST | -18.47 |
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -16.47 |
@@ -123,7 +124,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin dip to $47,000 on December 12? | LOST | -20.42 |
 | Will the price of Ethereum be above $1,500 on Decemb | LOST | -13.54 |
 | Will the price of Bitcoin be above $48,000 on Decemb | LOST | -19.93 |
-| Will Russia and Ukraine hold any diplomatic meeting  | LOST | -12.14 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -148,4 +148,4 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | 0.15–0.20 | 163 | 16% | +2% |
 | 0.20–0.25 | 151 | 24% | +4% |
 | 0.25–0.30 | 166 | 24% | -9% |
-| 0.30–0.33 | 148 | 26% | -19% |
+| 0.30–0.33 | 149 | 26% | -18% |
