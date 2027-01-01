@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2027-01-01T11:38:26.770715+00:00
+# Poly underdog paper state — 2027-01-01T14:47:07.389047+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **15** ($249.74)  ·  settled **656** (144W / 512L)
+- open **16** ($268.74)  ·  settled **656** (144W / 512L)
 - realized P&L **$-615.98**  ·  ROI **-6.0%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2027-01-01T11:12:06.946214+00:00
+- last scan: 2027-01-01T14:13:21.517375+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -52,6 +52,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | US x Iran effective ceasefire continues through Janu | No | 0.200 | $18.47 | 2027-01-03T04:59:08.016150+00:00 |
 | Will the New York Giants make the 2027 NFL Playoffs? | No | 0.210 | $18.95 | 2027-01-05T00:00:09.797051+00:00 |
 | Bitcoin Up or Down on January 1? | Down | 0.330 | $13.41 | 2027-01-01T17:00:09.931665+00:00 |
+| Will "Avengers: Doomsday" gross at least $55M on its | Yes | 0.302 | $19.00 | 2027-01-03T12:00:11.188380+00:00 |
 
 ## Settled
 | market | result | P&L |
