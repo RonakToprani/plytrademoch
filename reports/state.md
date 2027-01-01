@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2027-01-01T08:30:19.203289+00:00
+# Poly underdog paper state — 2027-01-01T11:38:26.770715+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **18** ($301.92)  ·  settled **652** (143W / 509L)
-- realized P&L **$-598.54**  ·  ROI **-5.9%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2027-01-01T08:10:40.358311+00:00
+- open **15** ($249.74)  ·  settled **656** (144W / 512L)
+- realized P&L **$-615.98**  ·  ROI **-6.0%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2027-01-01T11:12:06.946214+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -41,12 +41,8 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will USD be between 3.0M and 3.5M Iranian rials on D | Yes | 0.220 | $19.43 | 2026-12-31T23:59:10.021418+00:00 |
 | Houthis capture Taiz city by December 31? | Yes | 0.179 | $14.72 | 2027-01-01T04:59:09.925398+00:00 |
 | Will any AI model reach a Chatbot Arena score of at  | Yes | 0.230 | $20.93 | 2027-01-01T04:59:16.335247+00:00 |
-| Will Export-control chip security become law this ye | No | 0.330 | $15.89 | 2027-01-01T04:59:11.121949+00:00 |
-| Next Muse Spark (1.4+) released by December 31, 2026 | Yes | 0.179 | $12.23 | 2027-01-01T04:59:11.879341+00:00 |
-| Will the highest score achieved by a SpaceXAI Grok m | Yes | 0.326 | $20.79 | 2027-01-01T04:59:12.019002+00:00 |
 | Will the total domestic gross for "The Hunger Games: | No | 0.210 | $13.81 | 2027-01-01T04:59:09.642119+00:00 |
 | Will Max Martin attend Taylor Swift's wedding? | Yes | 0.290 | $11.19 | 2026-12-31T00:00:12.390004+00:00 |
-| Will Frank Ocean release a new song in 2026? | Yes | 0.285 | $16.68 | 2027-01-02T07:59:10.843373+00:00 |
 | US x Cuba effective ceasefire continues through Janu | No | 0.190 | $17.20 | 2027-01-06T04:59:11.057141+00:00 |
 | Israel x Iran ceasefire continues through January 5, | No | 0.200 | $17.87 | 2027-01-06T04:59:10.452346+00:00 |
 | Will Bitcoin reach $52,000 December 28-January 3? | No | 0.260 | $18.61 | 2027-01-04T05:00:10.771837+00:00 |
@@ -55,6 +51,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Ethereum reach $1,700 December 28-January 3? | Yes | 0.204 | $17.87 | 2027-01-04T05:00:10.727192+00:00 |
 | US x Iran effective ceasefire continues through Janu | No | 0.200 | $18.47 | 2027-01-03T04:59:08.016150+00:00 |
 | Will the New York Giants make the 2027 NFL Playoffs? | No | 0.210 | $18.95 | 2027-01-05T00:00:09.797051+00:00 |
+| Bitcoin Up or Down on January 1? | Down | 0.330 | $13.41 | 2027-01-01T17:00:09.931665+00:00 |
 
 ## Settled
 | market | result | P&L |
@@ -63,12 +60,16 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | US x Iran effective ceasefire continues through Janu | WON | +52.97 |
 | Israel military action against Lebanon on December 2 | WON | +34.20 |
 | Will Bitcoin reach $49,000 on December 28? | LOST | -17.22 |
+| Will Frank Ocean release a new song in 2026? | LOST | -16.68 |
 | W15 Monastir: Amarni Banks vs Gala Ivanovic | LOST | -17.22 |
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -18.27 |
 | Will Bitcoin reach $50,000 on December 26? | LOST | -16.63 |
 | W15 Monastir: Gala Ivanovic vs Sophia Biolay | LOST | -21.08 |
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -13.28 |
 | Next Grok Model (4.8+) released by December 31, 2026 | WON | +29.76 |
+| Will the highest score achieved by a SpaceXAI Grok m | LOST | -20.79 |
+| Next Muse Spark (1.4+) released by December 31, 2026 | LOST | -12.23 |
+| Will Export-control chip security become law this ye | WON | +32.26 |
 | Will Ethereum dip to $1,400 in December? | LOST | -18.47 |
 | Will NVIDIA be the second-largest company in the wor | LOST | -20.67 |
 | Will Sheikh Hasina return to Bangladesh by December  | LOST | -18.47 |
@@ -115,10 +116,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin dip to $38,000 December 14-20? | LOST | -12.23 |
 | Will the price of Bitcoin be above $44,000 on Decemb | LOST | -20.01 |
 | Next Claude Opus (5.6+) released by December 15, 202 | LOST | -10.93 |
-| Russia x Ukraine major prisoner exchange by December | WON | +38.19 |
-| Will the Central Bank of Chile make no change to the | WON | +69.38 |
-| Will "Avengers: Doomsday" Opening Weekend Box Office | LOST | -13.54 |
-| Will the price of Bitcoin be above $46,000 on Decemb | LOST | -19.93 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -140,7 +137,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | bucket | n | win% | ROI |
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
-| 0.15–0.20 | 166 | 16% | +0% |
+| 0.15–0.20 | 167 | 16% | -0% |
 | 0.20–0.25 | 153 | 24% | +6% |
-| 0.25–0.30 | 166 | 24% | -9% |
-| 0.30–0.33 | 150 | 26% | -19% |
+| 0.25–0.30 | 167 | 24% | -10% |
+| 0.30–0.33 | 152 | 26% | -18% |
