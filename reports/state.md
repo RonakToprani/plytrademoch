@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2027-01-01T14:47:07.389047+00:00
+# Poly underdog paper state — 2027-01-01T17:55:47.372955+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **16** ($268.74)  ·  settled **656** (144W / 512L)
-- realized P&L **$-615.98**  ·  ROI **-6.0%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2027-01-01T14:13:21.517375+00:00
+- open **15** ($247.33)  ·  settled **659** (145W / 514L)
+- realized P&L **$-626.90**  ·  ROI **-6.1%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2027-01-01T17:44:54.015182+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -40,23 +40,24 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Elif Eralp be the next Governing Mayor of Berli | No | 0.304 | $16.52 | 2026-09-20T23:59:07.655567+00:00 |
 | Will USD be between 3.0M and 3.5M Iranian rials on D | Yes | 0.220 | $19.43 | 2026-12-31T23:59:10.021418+00:00 |
 | Houthis capture Taiz city by December 31? | Yes | 0.179 | $14.72 | 2027-01-01T04:59:09.925398+00:00 |
-| Will any AI model reach a Chatbot Arena score of at  | Yes | 0.230 | $20.93 | 2027-01-01T04:59:16.335247+00:00 |
 | Will the total domestic gross for "The Hunger Games: | No | 0.210 | $13.81 | 2027-01-01T04:59:09.642119+00:00 |
 | Will Max Martin attend Taylor Swift's wedding? | Yes | 0.290 | $11.19 | 2026-12-31T00:00:12.390004+00:00 |
 | US x Cuba effective ceasefire continues through Janu | No | 0.190 | $17.20 | 2027-01-06T04:59:11.057141+00:00 |
 | Israel x Iran ceasefire continues through January 5, | No | 0.200 | $17.87 | 2027-01-06T04:59:10.452346+00:00 |
 | Will Bitcoin reach $52,000 December 28-January 3? | No | 0.260 | $18.61 | 2027-01-04T05:00:10.771837+00:00 |
 | Will there be exactly 0 confirmed VEI 4 or higher vo | No | 0.292 | $13.54 | 2027-01-01T04:59:09.575753+00:00 |
-| Will the price of Bitcoin be above $50,000 on Januar | Yes | 0.290 | $17.22 | 2027-01-01T17:00:09.938030+00:00 |
 | Will Ethereum reach $1,700 December 28-January 3? | Yes | 0.204 | $17.87 | 2027-01-04T05:00:10.727192+00:00 |
 | US x Iran effective ceasefire continues through Janu | No | 0.200 | $18.47 | 2027-01-03T04:59:08.016150+00:00 |
 | Will the New York Giants make the 2027 NFL Playoffs? | No | 0.210 | $18.95 | 2027-01-05T00:00:09.797051+00:00 |
-| Bitcoin Up or Down on January 1? | Down | 0.330 | $13.41 | 2027-01-01T17:00:09.931665+00:00 |
 | Will "Avengers: Doomsday" gross at least $55M on its | Yes | 0.302 | $19.00 | 2027-01-03T12:00:11.188380+00:00 |
+| Will Bitcoin dip to $48,000 on January 1? | Yes | 0.276 | $17.92 | 2027-01-02T05:00:10.103853+00:00 |
+| Will the price of Bitcoin be above $48,000 on Januar | No | 0.170 | $12.23 | 2027-01-02T17:00:07.825596+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Bitcoin Up or Down on January 1? | WON | +27.23 |
+| Will the price of Bitcoin be above $50,000 on Januar | LOST | -17.22 |
 | Will the price of Bitcoin be above $52,000 on Decemb | LOST | -18.87 |
 | US x Iran effective ceasefire continues through Janu | WON | +52.97 |
 | Israel military action against Lebanon on December 2 | WON | +34.20 |
@@ -71,6 +72,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the highest score achieved by a SpaceXAI Grok m | LOST | -20.79 |
 | Next Muse Spark (1.4+) released by December 31, 2026 | LOST | -12.23 |
 | Will Export-control chip security become law this ye | WON | +32.26 |
+| Will any AI model reach a Chatbot Arena score of at  | LOST | -20.93 |
 | Will Ethereum dip to $1,400 in December? | LOST | -18.47 |
 | Will NVIDIA be the second-largest company in the wor | LOST | -20.67 |
 | Will Sheikh Hasina return to Bangladesh by December  | LOST | -18.47 |
@@ -114,9 +116,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Northampton Town FC vs. Exeter City FC end in a | WON | +33.77 |
 | Will the price of Bitcoin be above $42,000 on Decemb | LOST | -20.17 |
 | Will "Avengers: Doomsday" Opening Weekend Box Office | WON | +73.03 |
-| Will Bitcoin dip to $38,000 December 14-20? | LOST | -12.23 |
-| Will the price of Bitcoin be above $44,000 on Decemb | LOST | -20.01 |
-| Next Claude Opus (5.6+) released by December 15, 202 | LOST | -10.93 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -139,6 +138,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 |---|---|---|---|
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 167 | 16% | -0% |
-| 0.20–0.25 | 153 | 24% | +6% |
-| 0.25–0.30 | 167 | 24% | -10% |
-| 0.30–0.33 | 152 | 26% | -18% |
+| 0.20–0.25 | 154 | 24% | +5% |
+| 0.25–0.30 | 168 | 24% | -10% |
+| 0.30–0.33 | 153 | 27% | -17% |
