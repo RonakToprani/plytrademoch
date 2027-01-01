@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2026-12-31T23:06:00.980560+00:00
+# Poly underdog paper state — 2027-01-01T02:13:11.908158+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **22** ($362.29)  ·  settled **644** (141W / 503L)
-- realized P&L **$-597.01**  ·  ROI **-6.0%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2026-12-31T22:36:27.905813+00:00
+- open **23** ($376.71)  ·  settled **645** (141W / 504L)
+- realized P&L **$-617.68**  ·  ROI **-6.2%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2027-01-01T01:37:46.656374+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -45,7 +45,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will 4 Jensen Huang affairs be reported by December  | No | 0.330 | $15.89 | 2027-01-01T04:59:11.883695+00:00 |
 | Will Bitcoin reach $55,000 in December? | Yes | 0.170 | $14.59 | 2027-01-01T05:00:12.587302+00:00 |
 | Will Bitcoin reach $55,000 by December 31, 2026? | Yes | 0.172 | $15.42 | 2027-01-01T05:00:13.323013+00:00 |
-| Will NVIDIA be the second-largest company in the wor | Yes | 0.251 | $20.67 | 2027-01-01T04:59:14.856567+00:00 |
 | Will Ethereum dip to $1,400 in December? | Yes | 0.200 | $18.47 | 2027-01-01T05:00:15.542449+00:00 |
 | Will any AI model reach a Chatbot Arena score of at  | Yes | 0.230 | $20.93 | 2027-01-01T04:59:16.335247+00:00 |
 | Will Export-control chip security become law this ye | No | 0.330 | $15.89 | 2027-01-01T04:59:11.121949+00:00 |
@@ -59,6 +58,8 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Israel x Iran ceasefire continues through January 5, | No | 0.200 | $17.87 | 2027-01-06T04:59:10.452346+00:00 |
 | Will Bitcoin reach $52,000 December 28-January 3? | No | 0.260 | $18.61 | 2027-01-04T05:00:10.771837+00:00 |
 | Will there be exactly 0 confirmed VEI 4 or higher vo | No | 0.292 | $13.54 | 2027-01-01T04:59:09.575753+00:00 |
+| Will the price of Bitcoin be above $50,000 on Januar | Yes | 0.290 | $17.22 | 2027-01-01T17:00:09.938030+00:00 |
+| Will Ethereum reach $1,700 December 28-January 3? | Yes | 0.204 | $17.87 | 2027-01-04T05:00:10.727192+00:00 |
 
 ## Settled
 | market | result | P&L |
@@ -72,6 +73,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin reach $50,000 on December 26? | LOST | -16.63 |
 | W15 Monastir: Gala Ivanovic vs Sophia Biolay | LOST | -21.08 |
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -13.28 |
+| Will NVIDIA be the second-largest company in the wor | LOST | -20.67 |
 | Will Sheikh Hasina return to Bangladesh by December  | LOST | -18.47 |
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -16.47 |
 | Will Bitcoin reach $50,000 on December 24? | LOST | -16.52 |
@@ -122,7 +124,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Ethereum be above $1,500 on Decemb | LOST | -13.54 |
 | Will the price of Bitcoin be above $48,000 on Decemb | LOST | -19.93 |
 | Will Russia and Ukraine hold any diplomatic meeting  | LOST | -12.14 |
-| Will GPT Astra 6.3+ be released on December 11, 2026 | LOST | -17.53 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -146,5 +147,5 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 163 | 16% | +2% |
 | 0.20–0.25 | 151 | 24% | +4% |
-| 0.25–0.30 | 165 | 24% | -9% |
+| 0.25–0.30 | 166 | 24% | -9% |
 | 0.30–0.33 | 148 | 26% | -19% |
