@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2027-01-01T17:55:47.372955+00:00
+# Poly underdog paper state — 2027-01-01T21:04:06.204843+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **15** ($247.33)  ·  settled **659** (145W / 514L)
-- realized P&L **$-626.90**  ·  ROI **-6.1%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2027-01-01T17:44:54.015182+00:00
+- open **14** ($236.14)  ·  settled **660** (145W / 515L)
+- realized P&L **$-638.09**  ·  ROI **-6.2%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2027-01-01T20:46:15.540421+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -41,7 +41,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will USD be between 3.0M and 3.5M Iranian rials on D | Yes | 0.220 | $19.43 | 2026-12-31T23:59:10.021418+00:00 |
 | Houthis capture Taiz city by December 31? | Yes | 0.179 | $14.72 | 2027-01-01T04:59:09.925398+00:00 |
 | Will the total domestic gross for "The Hunger Games: | No | 0.210 | $13.81 | 2027-01-01T04:59:09.642119+00:00 |
-| Will Max Martin attend Taylor Swift's wedding? | Yes | 0.290 | $11.19 | 2026-12-31T00:00:12.390004+00:00 |
 | US x Cuba effective ceasefire continues through Janu | No | 0.190 | $17.20 | 2027-01-06T04:59:11.057141+00:00 |
 | Israel x Iran ceasefire continues through January 5, | No | 0.200 | $17.87 | 2027-01-06T04:59:10.452346+00:00 |
 | Will Bitcoin reach $52,000 December 28-January 3? | No | 0.260 | $18.61 | 2027-01-04T05:00:10.771837+00:00 |
@@ -67,6 +66,7 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -18.27 |
 | Will Bitcoin reach $50,000 on December 26? | LOST | -16.63 |
 | W15 Monastir: Gala Ivanovic vs Sophia Biolay | LOST | -21.08 |
+| Will Max Martin attend Taylor Swift's wedding? | LOST | -11.19 |
 | Will the price of Bitcoin be above $50,000 on Decemb | LOST | -13.28 |
 | Next Grok Model (4.8+) released by December 31, 2026 | WON | +29.76 |
 | Will the highest score achieved by a SpaceXAI Grok m | LOST | -20.79 |
@@ -115,7 +115,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will the price of Bitcoin be above $42,000 on Decemb | LOST | -10.93 |
 | Will Northampton Town FC vs. Exeter City FC end in a | WON | +33.77 |
 | Will the price of Bitcoin be above $42,000 on Decemb | LOST | -20.17 |
-| Will "Avengers: Doomsday" Opening Weekend Box Office | WON | +73.03 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -139,5 +138,5 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 167 | 16% | -0% |
 | 0.20–0.25 | 154 | 24% | +5% |
-| 0.25–0.30 | 168 | 24% | -10% |
+| 0.25–0.30 | 169 | 24% | -11% |
 | 0.30–0.33 | 153 | 27% | -17% |
