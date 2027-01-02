@@ -1,4 +1,4 @@
-# Poly underdog paper state — 2027-01-01T21:04:06.204843+00:00
+# Poly underdog paper state — 2027-01-02T00:12:58.048692+00:00
 
 **Strategy:** buy the underdog outcome token priced **0.15–0.33** on liquid
 Polymarket markets resolving in **6–168h**; hold to resolution. Fractional-
@@ -30,9 +30,9 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
   sub-floor fills plus a stale resolution cache, both fixed 2026-08-03.)
 
 ## Book
-- open **14** ($236.14)  ·  settled **660** (145W / 515L)
-- realized P&L **$-638.09**  ·  ROI **-6.2%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
-- last scan: 2027-01-01T20:46:15.540421+00:00
+- open **15** ($251.18)  ·  settled **661** (146W / 515L)
+- realized P&L **$-590.96**  ·  ROI **-5.8%** (backtest exp ~+20.3%)  ·  win **22%** (exp ~29.6%)
+- last scan: 2027-01-01T23:47:34.817031+00:00
 
 ## Open positions
 | market | side | entry | stake | resolves |
@@ -49,12 +49,14 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | US x Iran effective ceasefire continues through Janu | No | 0.200 | $18.47 | 2027-01-03T04:59:08.016150+00:00 |
 | Will the New York Giants make the 2027 NFL Playoffs? | No | 0.210 | $18.95 | 2027-01-05T00:00:09.797051+00:00 |
 | Will "Avengers: Doomsday" gross at least $55M on its | Yes | 0.302 | $19.00 | 2027-01-03T12:00:11.188380+00:00 |
-| Will Bitcoin dip to $48,000 on January 1? | Yes | 0.276 | $17.92 | 2027-01-02T05:00:10.103853+00:00 |
 | Will the price of Bitcoin be above $48,000 on Januar | No | 0.170 | $12.23 | 2027-01-02T17:00:07.825596+00:00 |
+| Map Handicap: BIG (-1.5) vs 1113 (+1.5) | 1113 | 0.220 | $19.93 | 2027-01-02T16:00:09.770861+00:00 |
+| Will Bitcoin dip to $47,000 on January 1? | Yes | 0.308 | $13.03 | 2027-01-02T05:00:10.292060+00:00 |
 
 ## Settled
 | market | result | P&L |
 |---|---|---|
+| Will Bitcoin dip to $48,000 on January 1? | WON | +47.13 |
 | Bitcoin Up or Down on January 1? | WON | +27.23 |
 | Will the price of Bitcoin be above $50,000 on Januar | LOST | -17.22 |
 | Will the price of Bitcoin be above $52,000 on Decemb | LOST | -18.87 |
@@ -114,7 +116,6 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | Will Bitcoin dip to $43,000 on December 15? | LOST | -15.23 |
 | Will the price of Bitcoin be above $42,000 on Decemb | LOST | -10.93 |
 | Will Northampton Town FC vs. Exeter City FC end in a | WON | +33.77 |
-| Will the price of Bitcoin be above $42,000 on Decemb | LOST | -20.17 |
 
 ## Edge by price band (out-of-sample, cached universe, 48h horizon)
 | band | n | win% | mean px | buy ROI |
@@ -138,5 +139,5 @@ source of truth for what 'working' looks like, recalibrated 2026-08-05 on
 | <0.15 | 17 | 6% | -54% |
 | 0.15–0.20 | 167 | 16% | -0% |
 | 0.20–0.25 | 154 | 24% | +5% |
-| 0.25–0.30 | 169 | 24% | -11% |
+| 0.25–0.30 | 170 | 24% | -9% |
 | 0.30–0.33 | 153 | 27% | -17% |
